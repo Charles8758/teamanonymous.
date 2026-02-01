@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>📘 Maths – Percentage Classes</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #00b4d8, #009688);
+      background-size: 200% 200%;
+      animation: moveGradient 6s ease infinite;
+      color: #fff;
+      text-align: center;
+      min-height: 100vh;
+      padding: 40px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    @keyframes moveGradient {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      background: linear-gradient(90deg, #00e5ff, #43cea2, #00b4db);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 20px;
+      animation: shine 4s linear infinite;
+    }
+
+    @keyframes shine {
+      from { background-position: 0%; }
+      to { background-position: 200%; }
+    }
+
+    .subtitle {
+      opacity: 0.9;
+      margin-bottom: 30px;
+    }
+
+    .lecture-box {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 18px;
+      max-width: 700px;
+      width: 100%;
+      padding: 25px;
+      margin-bottom: 20px;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+
+    .lecture-box:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 40px rgba(0, 180, 219, 0.35);
+      border-color: rgba(0, 180, 219, 0.4);
+    }
+
+    .lecture-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: #dfffff;
+    }
+
+    .lecture-content {
+      display: none;
+      text-align: left;
+      color: #e0f8f8;
+      font-size: 1rem;
+      margin-top: 15px;
+      line-height: 1.6;
+      animation: fadeIn 0.4s ease;
+    }
+
+    .lecture-content.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .btn-watch {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 12px 28px;
+      border-radius: 40px;
+      background: linear-gradient(135deg, #43cea2, #00b4db);
+      color: white;
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: 0 5px 20px rgba(0, 180, 219, 0.4);
+      transition: all 0.3s ease;
+    }
+
+    .btn-watch:hover {
+      background: linear-gradient(135deg, #00e5ff, #43cea2);
+      transform: scale(1.05);
+      box-shadow: 0 10px 30px rgba(0, 180, 219, 0.5);
+    }
+
+    .btn-back {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 12px 30px;
+      background: linear-gradient(135deg, #185a9d, #43cea2);
+      border-radius: 40px;
+      color: white;
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+      transition: all 0.3s ease;
+    }
+
+    .btn-back:hover {
+      transform: scale(1.05);
+      background: linear-gradient(135deg, #43cea2, #185a9d);
+    }
+  </style>
+</head>
+
+<body>
+  <h1>📘 Maths – Percentage Classes</h1>
+  <div class="subtitle">Master Percentage Concepts | Learn | Revise | Practice</div>
+
+  <!-- Lecture 1 -->
+  <div class="lecture-box" onclick="toggleLecture('lecture1', 'arrow1')">
+    <div class="lecture-header">
+      <span>1️⃣ Introduction</span>
+      <span id="arrow1">▼</span>
+    </div>
+    <div id="lecture1" class="lecture-content">
+      <p><strong>Duration:</strong> 45 min</p>
+      <p><strong>Description:</strong> Percentage basics and introduction</p>
+      <a href="https://us06web.zoom.us/rec/share/WgcN8PdXx3CmHIES8xUoAuUMkiyRwlKS9_tO9hiSQ6OUHnZDEu3oXKJC2XrBV4K8.2jU2mByfj_rl4-YF" target="_blank" class="btn-watch">🎥 Watch Class</a>
+    </div>
+  </div>
+
+  <!-- Lecture 2 -->
+  <div class="lecture-box" onclick="toggleLecture('lecture2', 'arrow2')">
+    <div class="lecture-header">
+      <span>2️⃣ Percentage Class 1</span>
+      <span id="arrow2">▼</span>
+    </div>
+    <div id="lecture2" class="lecture-content">
+      <p><strong>Duration:</strong> 50 min</p>
+      <p><strong>Description:</strong> Advanced percentage problems</p>
+      <a href="https://us06web.zoom.us/rec/share/N9dHsbL-Jh2UcGBXqMg5Y0P4TXVPTjLp7M3pSECyjT9F62Xn0SSjgu7TvUEkCjo_.41UVb422UO0UknbY" target="_blank" class="btn-watch">🎥 Watch Class</a>
+    </div>
+  </div>
+
+  <!-- Lecture 3 -->
+  <div class="lecture-box" onclick="toggleLecture('lecture3', 'arrow3')">
+    <div class="lecture-header">
+      <span>3️⃣ Percentage Class 2</span>
+      <span id="arrow3">▼</span>
+    </div>
+    <div id="lecture3" class="lecture-content">
+      <p><strong>Duration:</strong> 60 min</p>
+      <p><strong>Description:</strong> High-level exam-oriented practice</p>
+      <a href="https://us06web.zoom.us/rec/share/UfoiayixhQj6rSAP0Nmi69aJMpjjIgE6xYlWdXVzyuoX7-4-RC2Nx-xQ65ZjOUpn.qJZsFRQdNnEBmFEr" target="_blank" class="btn-watch">🎥 Watch Class</a>
+    </div>
+  </div>
+
+  <!-- Lecture 4 -->
+  <div class="lecture-box" onclick="toggleLecture('lecture4', 'arrow4')">
+    <div class="lecture-header">
+      <span>4️⃣ Percentage Class 3</span>
+      <span id="arrow4">▼</span>
+    </div>
+    <div id="lecture4" class="lecture-content">
+      <p><strong>Duration:</strong> 65 min</p>
+      <p><strong>Description:</strong> Final revision and problem solving on Percentage</p>
+      <a href="https://us06web.zoom.us/rec/share/pgVIMvzgr4VE16QAo4NLrPtLRoyTmJko9UjmAtIFrgnEMJ_gXD2r6m1WYdZnoUI4._OgLIYz74KW02wWW" target="_blank" class="btn-watch">🎥 Watch Class</a>
+    </div>
+  </div>
+
+  <!-- Lecture 5 -->
+  <div class="lecture-box" onclick="toggleLecture('lecture5', 'arrow5')">
+    <div class="lecture-header">
+      <span>5️⃣ Percentage Class 4</span>
+      <span id="arrow5">▼</span>
+    </div>
+    <div id="lecture5" class="lecture-content">
+      <p><strong>Duration:</strong> 70 min</p>
+      <p><strong>Description:</strong> Advanced percentage practice and tricky exam problems</p>
+      <a href="https://us06web.zoom.us/rec/share/ZgK3S60TpGd1xn7lcoWz1Dv0J_rrNLf66tztFNtMc0oqpHbmaOy8GGq8kMmssJKx.v1heNFX4yx4MC9tg" target="_blank" class="btn-watch">🎥 Watch Class</a>
+    </div>
+  </div>
+
+  <!-- Lecture 6 -->
+  <div class="lecture-box" onclick="toggleLecture('lecture6', 'arrow6')">
+    <div class="lecture-header">
+      <span>6️⃣ Percentage Class 5</span>
+      <span id="arrow6">▼</span>
+    </div>
+    <div id="lecture6" class="lecture-content">
+      <p><strong>Duration:</strong> 70 min</p>
+      <p><strong>Description:</strong> Advanced percentage practice and tricky exam problems</p>
+      <a href="https://us06web.zoom.us/rec/share/_d6T40PgAeOR_7A87hqimzVD_7R5c4oJfaMNRB8328yHcuY6TGTCHoigDzBl17mK.r3zzlWP6zWYnLSIt" target="_blank" class="btn-watch">🎥 Watch Class</a>
+    </div>
+  </div>
+
+  <!-- Lecture 7 -->
+  <div class="lecture-box" onclick="toggleLecture('lecture7', 'arrow7')">
+    <div class="lecture-header">
+      <span>7️⃣ Percentage Last Class</span>
+      <span id="arrow7">▼</span>
+    </div>
+    <div id="lecture7" class="lecture-content">
+      <p><strong>Duration:</strong> 75 min</p>
+      <p><strong>Description:</strong> Percentage advanced level and final summary session</p>
+      <a href="https://us06web.zoom.us/rec/share/q_gfRsBHP5RdTBZYNIugZ4mXNDBqus3j2Eo6QR_S_BE8C5d0UcUEkh3dO552yytp.WWP37tbVmhgn6trC" target="_blank" class="btn-watch">🎥 Watch Class</a>
+    </div>
+  </div>
+   
+  <!-- Lecture 8 (NEW) -->
+  <div class="lecture-box" onclick="toggleLecture('lecture8','arrow8')">
+    <div class="lecture-header">
+      <span>8️⃣ Profit and Loss – Class 1</span>
+      <span id="arrow8">▼</span>
+    </div>
+    <div id="lecture8" class="lecture-content">
+      <p><strong>Duration:</strong> 70 min</p>
+      <p><strong>Description:</strong> Introduction to Profit and Loss – concepts, cost price, selling price, and examples.</p>
+      <a href="https://us06web.zoom.us/rec/share/ryhiOd6aFMsVmB4OS2QWTAvHHkCJfDH0uPex_gyPITKDeiltxuPe3_5XY5tS9zEx.MXj6MBzjJeK2mKTc"
+         target="_blank" class="btn-watch">🎥 Watch Class</a>
+    </div>
+  </div>
+
+  <!-- Lecture 9 (NEW) -->
+<div class="lecture-box" onclick="toggleLecture('lecture9','arrow9')">
+  <div class="lecture-header">
+    <span>9️⃣ Profit and Loss – Class 2</span>
+    <span id="arrow9">▼</span>
+  </div>
+  <div id="lecture9" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> Advanced Profit and Loss – discount, marked price, and tricky exam problems.</p>
+    <a href="https://us06web.zoom.us/rec/share/JIW-wdUvjrCv0yvUG8LUwtlO3llwW83pQWDcGF1ler2tMWwkav7Kj6ZKqcaam12V.ebTcfE7RCiP9gWjz"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 10 (NEW) -->
+<div class="lecture-box" onclick="toggleLecture('lecture10','arrow10')">
+  <div class="lecture-header">
+    <span>🔟 Profit and Loss – Class 3</span>
+    <span id="arrow10">▼</span>
+  </div>
+  <div id="lecture10" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> Profit & Loss advanced concepts – successive discount, overall profit/loss, real exam problems.</p>
+    <a href="https://us06web.zoom.us/rec/share/3y7FRx74qG5fwi-YZMSJqZFzZgiBD1M5pqk3-qrbYgrXupE7Dxm_0Wy-VlXiha8E.wx7aDqpV_Fo2oFR3"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 11 (NEW) -->
+<div class="lecture-box" onclick="toggleLecture('lecture11','arrow11')">
+  <div class="lecture-header">
+    <span>1️⃣1️⃣ Profit and Loss – Class 4</span>
+    <span id="arrow11">▼</span>
+  </div>
+  <div id="lecture11" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> Profit & Loss expert session – cost price vs marked price, chain problems, timed drills.</p>
+    <a href="https://us06web.zoom.us/rec/share/Kb-8MbGJaLFLp9al6gGx_9tAbaCBx5yJ2GL8Ad6ZITw4ltpbGyfwDHt4sC697E_P.pqQSJzCca8eT5BjY"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 12 (NEW) -->
+<div class="lecture-box" onclick="toggleLecture('lecture12','arrow12')">
+  <div class="lecture-header">
+    <span>1️⃣2️⃣ Profit and Loss – Class 5</span>
+    <span id="arrow12">▼</span>
+  </div>
+  <div id="lecture12" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> Advanced profit & loss problems – real-life scenarios, percent profit, loss, and optimizing deals.</p>
+    <a href="https://us06web.zoom.us/rec/share/vN7kZi8ETUqwX9v9oNg_PAPC3CJTDH3UooiIUQMrjbezMeSzpblsF9DSQb-rJVg.vn7egFCV7VAjDOG6" 
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 13 (NEW) -->
+<div class="lecture-box" onclick="toggleLecture('lecture13','arrow13')">
+  <div class="lecture-header">
+    <span>1️⃣3️⃣ Profit & Loss – Class 6</span>
+    <span id="arrow13">▼</span>
+  </div>
+  <div id="lecture13" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> Further Profit & Loss practice including successive profit/loss and combining profit-loss transactions.</p>
+    <a href="https://us06web.zoom.us/rec/share/vBGhFEJaR7RNJRHG0xVusJCK7ha7oc8a35Ded6_S5a5mtQpz3H2RD_NG2VNloisP.zeKQbFznXxw08BpE" 
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 14 -->
+<div class="lecture-box" onclick="toggleLecture('lecture14','arrow14')">
+  <div class="lecture-header">
+    <span>1️⃣4️⃣ Interest – Class 1</span>
+    <span id="arrow14">▼</span>
+  </div>
+  <div id="lecture14" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> Introduction to Simple Interest, basic formulas, and concept-building.</p>
+    <a href="https://us06web.zoom.us/rec/share/2PyLkoMhvZ-jlVoQQ23Y84KBOSIbC8bFQLtzkFAmk99puDZGY7CNQHd5FrGWAHKu.6t30G9HcjONIJMRl"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 15 -->
+<div class="lecture-box" onclick="toggleLecture('lecture15','arrow15')">
+  <div class="lecture-header">
+    <span>1️⃣5️⃣ Interest – Class 2</span>
+    <span id="arrow15">▼</span>
+  </div>
+  <div id="lecture15" class="lecture-content">
+    <p><strong>Duration:</strong> 80 min</p>
+    <p><strong>Description:</strong> Deeper dive into Simple Interest questions, problem-solving with examples.</p>
+    <a href="https://us06web.zoom.us/rec/share/vKme4TSBVW4v7LSnJ8jF1rZWg4WfChw4_aeNKqmtn_wiipBxpE4JJmUz6DBxKBzp.FWjyB8BYFFhxvRJL" 
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 16 -->
+<div class="lecture-box" onclick="toggleLecture('lecture16')">
+  <div class="lecture-header">
+    <span>1️⃣6️⃣ Interest — Class 3</span>
+    <i id="arrow-lecture16">▼</i>
+  </div>
+  <div id="lecture16" class="lecture-content">
+    <p><strong>Duration:</strong> 70 min</p>
+    <p><strong>Description:</strong> Continuation of Interest topic — Class 3 with practice and examples.</p>
+    <a href="https://us06web.zoom.us/rec/share/WbmKj86WkJazT9brt_MeeX3c517IdRLEKiQUjLgnDnD2g-DMRqKdVlg2f2pNyMFW.cybJGJjkYyAc0_mM"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 17 -->
+<div class="lecture-box" onclick="toggleLecture('lecture17')">
+  <div class="lecture-header">
+    <span>1️⃣7️⃣ Interest — Class 4</span>
+    <i id="arrow-lecture17">▼</i>
+  </div>
+  <div id="lecture17" class="lecture-content">
+    <p><strong>Duration:</strong> 70 min</p>
+    <p><strong>Description:</strong> Continuation of Interest topic — Class 4 with advanced examples and problem-solving.</p>
+    <a href="https://us06web.zoom.us/rec/share/aGLWJj5S3RogslbsuJ-Fd8Nbv4zJypfZcbON21KRlIkWHOcdUQegZhFcfplrYBJJ.UtbM2WKtXn2cFKos"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 18 -->
+<div class="lecture-box" onclick="toggleLecture('lecture18')">
+  <div class="lecture-header">
+    <span>1️⃣8️⃣ Interest — Class 5</span>
+    <i id="arrow-lecture18">▼</i>
+  </div>
+  <div id="lecture18" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> Advanced Interest concepts — Class 5 with detailed problem-solving and examples.</p>
+    <a href="https://us06web.zoom.us/rec/share/8XrlS9NZVsqlCr4MVgZ53oMzWIJDmxgEYRfWxJhIjsdab4wZWArKGu5LI9wzFMnb.6Lb916fLOjOEfjgt"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 19 -->
+<div class="lecture-box" onclick="toggleLecture('lecture19')">
+  <div class="lecture-header">
+    <span>1️⃣9️⃣ Average — Class 1</span>
+    <i id="arrow-lecture19">▼</i>
+  </div>
+  <div id="lecture19" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> Introduction to Average concepts — Class 1 with examples and practice problems.</p>
+    <a href="https://us06web.zoom.us/rec/share/cKab1cfDNjw-DHxZcS4oIcaHe6C9vum8IBKIzvBw8QCfGLf4o2bKa3wVQ5gD4UPq.XMGYUFcI5RYKfDyy"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 20 -->
+<div class="lecture-box" onclick="toggleLecture('lecture20')">
+  <div class="lecture-header">
+    <span>2️⃣0️⃣ Average — Class 2</span>
+    <i id="arrow-lecture20">▼</i>
+  </div>
+  <div id="lecture20" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> Continuation of Average topic — Class 2 with more examples and practice problems.</p>
+    <a href="https://us06web.zoom.us/rec/share/2euPAoMw5bwgbpKJkmcBJbFbs9t03QJQB7LRXiFIVo70ZoWDXKAERV-W9UlYBDL9.9fMMImLQ5s5K2S8D"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 21 -->
+<div class="lecture-box" onclick="toggleLecture('lecture21')">
+  <div class="lecture-header">
+    <span>2️⃣1️⃣ Number System — Class 1</span>
+    <i id="arrow-lecture21">▼</i>
+  </div>
+  <div id="lecture21" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> Introduction to Number System — Class 1 with basics and examples.</p>
+    <a href="https://us06web.zoom.us/rec/share/c_zWb_pgBookijhlBlsn_9-EukU1kMw6VplM7aEByRMIQsgeedXs9xf16KX6oXYW.zxOeZ6KEHHzaWWiF"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 22 -->
+<div class="lecture-box" onclick="toggleLecture('lecture22')">
+  <div class="lecture-header">
+    <span>2️⃣2️⃣ Number System — Class 2</span>
+    <i id="arrow-lecture22">▼</i>
+  </div>
+  <div id="lecture22" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> Continuation of Number System — Class 2 with advanced examples and practice.</p>
+    <a href="https://us06web.zoom.us/rec/share/Pqpec2UkhqpWbIvrnhrQMLLOmXNcJ6V9-vnkoTkgRNZswOZljJ1s7oMXxBRn5vXh.rVXnpbtzoQ4kkOCD"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 23 -->
+<div class="lecture-box" onclick="toggleLecture('lecture23')">
+  <div class="lecture-header">
+    <span>2️⃣3️⃣ Number System — Class 3</span>
+    <i id="arrow-lecture23">▼</i>
+  </div>
+  <div id="lecture23" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> Number System — Class 3, covering advanced concepts and practice problems.</p>
+    <a href="https://us06web.zoom.us/rec/share/9jKx4hAL5eNoQTWgDbqGJwLTpoajIs3O-BJeC7FdAx6TiogrOFvJzXnXm37XuIPZ.JK_5N7kbBouv_5KM"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 24 -->
+<div class="lecture-box" onclick="toggleLecture('lecture24')">
+  <div class="lecture-header">
+    <span>2️⃣4️⃣ Number System — Class 4</span>
+    <i id="arrow-lecture24">▼</i>
+  </div>
+  <div id="lecture24" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> Number System — Class 4, covering further advanced topics and practice problems.</p>
+    <a href="https://us06web.zoom.us/rec/share/kz1StIeI2Usp4o3kHi_ui7nYid4_WI9-WMN4tj05WDQE74f-C2QGUb6zhkE-5Hw.4xRcs9eR-euTU4lR"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 25 -->
+<div class="lecture-box" onclick="toggleLecture('lecture25')">
+  <div class="lecture-header">
+    <span>2️⃣5️⃣ Number System — Class 5</span>
+    <i id="arrow-lecture25">▼</i>
+  </div>
+  <div id="lecture25" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> Number System — Class 5, completing advanced concepts and practice problems.</p>
+    <a href="https://us06web.zoom.us/rec/share/ZdtHZCDmtV3NeI7ewbY8TSAioXYDzlOM527flIWL6BlCuluEZYjcQUnoKkmTRpBG.h2J7FwPwdLqCSWnj"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 26 -->
+<div class="lecture-box" onclick="toggleLecture('lecture26')">
+  <div class="lecture-header">
+    <span>2️⃣6️⃣ Number System — Class 6</span>
+    <i id="arrow-lecture26">▼</i>
+  </div>
+  <div id="lecture26" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> Number System — Class 6, continuation of advanced problems and practice.</p>
+    <a href="https://us06web.zoom.us/rec/share/FgsLXF1RqoFr8E6pSEhDz00lH6QL9v3NI38hp-BSmLNtBFdpblOdaHgi-aqIoGM.LTnnr0BHFGjOzI8M"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 27 -->
+<div class="lecture-box" onclick="toggleLecture('lecture27')">
+  <div class="lecture-header">
+    <span>2️⃣7️⃣ Number System — Class 7</span>
+    <i id="arrow-lecture27">▼</i>
+  </div>
+  <div id="lecture27" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> Number System — Class 7, continuation of advanced concepts and practice problems.</p>
+    <a href="https://us06web.zoom.us/rec/share/MLpyqtErrYVCdcdl1PTEXB8bImrxJXnUIkBSt4t108sRTHRd-E7WhVj1Z0Ogl69E.QaIDMC22V5WUrBYE"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 28 -->
+<div class="lecture-box" onclick="toggleLecture('lecture28')">
+  <div class="lecture-header">
+    <span>2️⃣8️⃣ Number System — Class 8</span>
+    <i id="arrow-lecture28">▼</i>
+  </div>
+  <div id="lecture28" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> Number System — Class 8, continuation of advanced concepts with practice questions.</p>
+    <a href="https://us06web.zoom.us/rec/share/BhDxgYlj35rqLkXHOn4Z0w7o9nziayP8rie2bcSbMtvtfJciNWWmtOzXxzsUqDVh.tDB_CMmu543tbxGD"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 29 -->
+<div class="lecture-box" onclick="toggleLecture('lecture29')">
+  <div class="lecture-header">
+    <span>2️⃣9️⃣ Number System — Class 9</span>
+    <i id="arrow-lecture29">▼</i>
+  </div>
+  <div id="lecture29" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> Number System — Class 9, advanced practice with problem-solving techniques.</p>
+    <a href="https://us06web.zoom.us/rec/share/rudyVpsmjhL1FRE-d58-PWaMGdhPIJz9Y5s5ByRZ7yDS_-gtV0E_FxAvM3iY3HSe.Tel_beNA8Lwv07IA"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 30 -->
+<div class="lecture-box" onclick="toggleLecture('lecture30')">
+  <div class="lecture-header">
+    <span>30 Number System — Class 10</span>
+    <i id="arrow-lecture30">▼</i>
+  </div>
+  <div id="lecture30" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> Number System — Class 10, advanced practice with problem-solving techniques.</p>
+    <a href="https://us06web.zoom.us/rec/share/zJ6NV81J5Z2FF4NKLttB9LRkxvkV5T6Ge_EERpzeyTjhVBlmv-nqk8uXsJZxhI5Z.Y9qaCCSeFPW2vWuu'"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 30 -->
+<div class="lecture-box" onclick="toggleLecture('lecture30')">
+  <div class="lecture-header">
+    <span>3️⃣0️⃣ Number System — Class 10</span>
+    <i id="arrow-lecture30">▼</i>
+  </div>
+  <div id="lecture30" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/zJ6NV81J5Z2FF4NKLttB9LRkxvkV5T6Ge_EERpzeyTjhVBlmv-nqk8uXsJZxhI5Z.Y9qaCCSeFPW2vWuu" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 31 -->
+<div class="lecture-box" onclick="toggleLecture('lecture31')">
+  <div class="lecture-header">
+    <span>3️⃣1️⃣ Number System — Class 11</span>
+    <i id="arrow-lecture31">▼</i>
+  </div>
+  <div id="lecture31" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/whe53r8RfCkcWbnhWifUu3VVK05osNo9IS6ZdLgSfRNOdf5qJ6BkXBOKHcLn3uuW.zr7_VGQP_A0l5Fbd" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 32 -->
+<div class="lecture-box" onclick="toggleLecture('lecture32')">
+  <div class="lecture-header">
+    <span>3️⃣2️⃣ Number System — Class 12</span>
+    <i id="arrow-lecture32">▼</i>
+  </div>
+  <div id="lecture32" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/RZ3YO8vC6mp5hHttuoGIHvcwosRtbeLm8YHuuXqWGpWwFzSktVcq7RZwieRurahT.kbg1IsvNsEtTWC1J" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 33 -->
+<div class="lecture-box" onclick="toggleLecture('lecture33')">
+  <div class="lecture-header">
+    <span>3️⃣3️⃣ LCM & HCF — Class 1</span>
+    <i id="arrow-lecture33">▼</i>
+  </div>
+  <div id="lecture33" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/IYFfI_KjvAm2c5eUTQqqVVXO9Aj5nCGx8cpaW9J3jgCvWvlAdp8Lv-SnbkRGbf1p.Qn-YvM0iTMlCo_zY" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 34 -->
+<div class="lecture-box" onclick="toggleLecture('lecture34')">
+  <div class="lecture-header">
+    <span>3️⃣4️⃣ LCM & HCF — Class 2</span>
+    <i id="arrow-lecture34">▼</i>
+  </div>
+  <div id="lecture34" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/xjDhwhkvtWyHEz16Fpmz5xaXspBVulP8vb0X37V9JYdyW0f0ut9YYsjR-A0kT-o3.Nowl5do1cDShZfdq" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 35 -->
+<div class="lecture-box" onclick="toggleLecture('lecture35')">
+  <div class="lecture-header">
+    <span>3️⃣5️⃣ LCM & HCF — Class 3</span>
+    <i id="arrow-lecture35">▼</i>
+  </div>
+  <div id="lecture35" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/yG3xjG9kL_GRV2hygv_1LhlM0r6jNqZ81H6rXeYY2-feSzQgsLn2KvLAdrP4Imw.YL2FSRTuPRUAMHJi" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 36 -->
+<div class="lecture-box" onclick="toggleLecture('lecture36')">
+  <div class="lecture-header">
+    <span>3️⃣6️⃣ Equation — Class 1</span>
+    <i id="arrow-lecture36">▼</i>
+  </div>
+  <div id="lecture36" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/JTEoeU8j5NQeo2e3yt_vGhomzeSerOqkr76yJ-FOpHmKroq8RJ7HN08AuvjYcYnR.CKv7jKVWkNTk8wR" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 37 -->
+<div class="lecture-box" onclick="toggleLecture('lecture37')">
+  <div class="lecture-header">
+    <span>3️⃣7️⃣ Equation — Class 2</span>
+    <i id="arrow-lecture37">▼</i>
+  </div>
+  <div id="lecture37" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/nzOhf-X0r2g5CsAx8IWxMo4WS_gxv9X4mB2PeOJRZkP0ZCytYECCEAivKhGo1tTu.EoKb6o2zPJzai17W" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 38 -->
+<div class="lecture-box" onclick="toggleLecture('lecture38')">
+  <div class="lecture-header">
+    <span>3️⃣8️⃣ Equation — Class 3</span>
+    <i id="arrow-lecture38">▼</i>
+  </div>
+  <div id="lecture38" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/2ETALIerNs5B-PMgJsrkeAbhel4JlaSooaFGr59fqcWCfqg1-Gq3--iBJankwZTt.Rzw7nlleofkFz-Dm" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 39 -->
+<div class="lecture-box" onclick="toggleLecture('lecture39')">
+  <div class="lecture-header">
+    <span>3️⃣9️⃣ Equation — Class 4</span>
+    <i id="arrow-lecture39">▼</i>
+  </div>
+  <div id="lecture39" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/97OatIjsbpsNDszNe0PDRO_BmRs-RkpZAetCBQ5lmaqIvJmIRpOtBMrgkXBWE31K.74x1IgaQgSahAIbt" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 40 -->
+<div class="lecture-box" onclick="toggleLecture('lecture40')">
+  <div class="lecture-header">
+    <span>4️⃣0️⃣ Equation — Class 5</span>
+    <i id="arrow-lecture40">▼</i>
+  </div>
+  <div id="lecture40" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/2YegExj9qmUYzgMLGKEhnpLskHHxNl1humExhuhyf-_kAbP1dDSHaCI2JnMjPHVf.wYmi1CIRhvh-WTaJ" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 41 -->
+<div class="lecture-box" onclick="toggleLecture('lecture41')">
+  <div class="lecture-header">
+    <span>4️⃣1️⃣ Equation — Class 6</span>
+    <i id="arrow-lecture41">▼</i>
+  </div>
+  <div id="lecture41" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/qv1jQe9x-aQcda8pt2IMXs_efaUePjQZqYdoGtKOW2fBL7rwxqS6rsbCQ2nl1Icw.CBCiEsi4yDHoS1g9" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 42 -->
+<div class="lecture-box" onclick="toggleLecture('lecture42')">
+  <div class="lecture-header">
+    <span>4️⃣2️⃣ Average — Class 1</span>
+    <i id="arrow-lecture42">▼</i>
+  </div>
+  <div id="lecture42" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/rLebD5D-y8VqegqmzbupwD_Gq6NqBCKVZq8yO1SfHNZO_fKi-w1Gbgd-lfgnUgoL.CYS8WUT68-ks2nTg"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 43 -->
+<div class="lecture-box" onclick="toggleLecture('lecture43')">
+  <div class="lecture-header">
+    <span>4️⃣3️⃣ Average — Class 2</span>
+    <i id="arrow-lecture43">▼</i>
+  </div>
+  <div id="lecture43" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/N1iSpTAp0IFbeqZPGMzH9BGDdpj2ygPewspmv_Snrx-TUnQzd53GhMRAO6A111rn.0H4iDAoV2q39ieHz"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 44 -->
+<div class="lecture-box" onclick="toggleLecture('lecture44')">
+  <div class="lecture-header">
+    <span>4️⃣4️⃣ Average — Class 3</span>
+    <i id="arrow-lecture44">▼</i>
+  </div>
+  <div id="lecture44" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/tAg4tQDt3-SebGof7TQ7-bf5iE5k4Ohkyn37o6619RKQkVtjcsMtOPGslXP4dAy9.4TnQFIvebx5ZqZjv"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 45 -->
+<div class="lecture-box" onclick="toggleLecture('lecture45','arrow45')">
+  <div class="lecture-header">
+    <span>45️⃣ AVERAGE CLASS 4</span>
+    <i id="arrow45">▼</i>
+  </div>
+  <div id="lecture45" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/TYhhJcXIYXOqrZ3WHAZ6wXq_ZoXjmGYDRED6NdGzJLBOOiqQ9bBBN4iF7sXRZHA3.0lE1ZAOiugvAer_o" target="_blank" class="btn-watch">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- Lecture 46 -->
+<div class="lecture-box" onclick="toggleLecture('lecture46','arrow46')">
+  <div class="lecture-header">
+    <span>46️⃣ AVERAGE CLASS 5</span>
+    <i id="arrow46">▼</i>
+  </div>
+  <div id="lecture46" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/i7pIY_YwkwhQjtTiwg8q-q8_KpGiYFtQyummZ3zwn2GaXnUv_JxZ5xUHAfBAciU.QVdQGUwq2OzuEJxX" target="_blank" class="btn-watch">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- Lecture 47 -->
+<div class="lecture-box" onclick="toggleLecture('lecture47','arrow47')">
+  <div class="lecture-header">
+    <span>47️⃣ AVERAGE CLASS 6</span>
+    <i id="arrow47">▼</i>
+  </div>
+  <div id="lecture47" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/XnJBlKhQWFCrBQjHzdm9hkokMCy7Oh-lZrKjYA-BGANJdOCm869-MRFMMG3WertJ.r1l4SSXvh-rpn7Dv" target="_blank" class="btn-watch">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+  <a href="dashboard.html" class="btn-back">⬅ Back to Dashboard</a>
+
+  <script>
+    function toggleLecture(id, arrowId) {
+      const content = document.getElementById(id);
+      const arrow = document.getElementById(arrowId);
+
+      // Close other lectures
+      document.querySelectorAll('.lecture-content').forEach(c => {
+        if (c.id !== id) c.classList.remove('active');
+      });
+      document.querySelectorAll('[id^="arrow"]').forEach(a => {
+        if (a.id !== arrowId) a.textContent = '▼';
+      });
+
+      // Toggle current lecture
+      const open = content.classList.toggle('active');
+      arrow.textContent = open ? '▲' : '▼';
+    }
+  </script>
+</body>
+</html>

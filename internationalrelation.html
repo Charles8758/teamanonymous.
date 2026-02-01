@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>🖤 Lecture Series — Black Edition</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    html,body{height:100%}
+
+    body{
+      font-family:"Poppins",sans-serif;
+      background: radial-gradient(circle at top, #111 0%, #000 60%);
+      color:#eaeaea;
+      min-height:100vh;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      padding:40px 18px;
+      position:relative;
+      overflow-x:hidden;
+    }
+
+    body::before{
+      content:"";
+      position:absolute;
+      top:-120px;
+      left:-120px;
+      width:420px;
+      height:420px;
+      background:radial-gradient(circle, rgba(0,255,255,0.18), transparent 65%);
+      filter:blur(120px);
+      z-index:0;
+      animation: floatGlow 12s ease-in-out infinite alternate;
+    }
+
+    @keyframes floatGlow{
+      0%{transform:translate(0,0)}
+      100%{transform:translate(260px,200px)}
+    }
+
+    h1{
+      z-index:1;
+      font-size:2.6rem;
+      text-align:center;
+      margin-bottom:12px;
+      background:linear-gradient(90deg,#00fff0,#00c6ff,#7cffcb);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+      letter-spacing:1px;
+    }
+
+    .subtitle{
+      margin-bottom:30px;
+      opacity:.85;
+      z-index:1;
+    }
+
+    .container{
+      width:100%;
+      max-width:920px;
+      display:flex;
+      flex-direction:column;
+      gap:20px;
+      z-index:1;
+    }
+
+    .lecture-box{
+      background:rgba(255,255,255,0.04);
+      border:1px solid rgba(255,255,255,0.08);
+      border-radius:18px;
+      padding:20px 26px;
+      backdrop-filter:blur(12px);
+      box-shadow:0 10px 35px rgba(0,0,0,0.8);
+      transition:.3s;
+      cursor:pointer;
+    }
+
+    .lecture-box:hover{
+      transform:translateY(-8px);
+      border-color:rgba(0,255,255,0.35);
+      box-shadow:0 20px 55px rgba(0,255,255,0.25);
+    }
+
+    .lecture-header{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      font-size:1.15rem;
+      font-weight:600;
+      color:#caffff;
+    }
+
+    .lecture-meta{
+      margin-top:14px;
+      display:none;
+      animation:fadeIn .3s ease;
+    }
+    .lecture-meta.active{display:block}
+
+    @keyframes fadeIn{
+      from{opacity:0;transform:translateY(-6px)}
+      to{opacity:1;transform:translateY(0)}
+    }
+
+    .btn-watch{
+      display:inline-block;
+      margin-top:14px;
+      padding:11px 26px;
+      border-radius:30px;
+      text-decoration:none;
+      font-weight:700;
+      background:linear-gradient(135deg,#00fff0,#00c6ff);
+      color:#001a1a;
+      box-shadow:0 0 30px rgba(0,255,255,0.4);
+      transition:.2s;
+    }
+
+    .btn-watch:hover{
+      transform:scale(1.06);
+      box-shadow:0 0 45px rgba(0,255,255,0.7);
+    }
+
+    .btn-back{
+      margin-top:30px;
+      padding:10px 26px;
+      border-radius:28px;
+      background:linear-gradient(135deg,#222,#000);
+      color:#fff;
+      text-decoration:none;
+      font-weight:700;
+      border:1px solid rgba(255,255,255,0.15);
+      transition:.2s;
+    }
+    .btn-back:hover{
+      transform:scale(1.04);
+      border-color:#00fff0;
+    }
+
+    footer{
+      margin-top:40px;
+      opacity:.7;
+      font-size:.9rem;
+      z-index:1;
+    }
+
+    @media(max-width:720px){
+      h1{font-size:2rem}
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>🖤 Lecture Series</h1>
+<div class="subtitle">Black Edition • Premium View</div>
+
+<div class="container">
+
+  <!-- LECTURE 1 -->
+  <div class="lecture-box" onclick="toggleLecture('l1','a1')">
+    <div class="lecture-header">
+      <div>1️⃣ NEighbourhood First Policy</div>
+      <div id="a1">▼</div>
+    </div>
+    <div id="l1" class="lecture-meta">
+      <a href="https://us06web.zoom.us/rec/share/RyLeJFkGd8nTe_2vFmCUz7L5Iew_qSP9ERK-LDAMUAP7k69BcrG2YpkV01ik_-vs.xNy_ILf67IdKEqzu"
+         target="_blank" class="btn-watch">
+        🎥 Watch Class
+      </a>
+    </div>
+  </div>
+
+  <!-- LECTURE 2 -->
+  <div class="lecture-box" onclick="toggleLecture('l2','a2')">
+    <div class="lecture-header">
+      <div>2️⃣ India and Its Neighbour</div>
+      <div id="a2">▼</div>
+    </div>
+    <div id="l2" class="lecture-meta">
+      <a href="https://us06web.zoom.us/rec/share/kGBLK9tX52UQCcuSdHPAnCnKqkkqMtb6MjB2uXmHZ04Lx6KK5FaSCQkUYi9hvftO.enAaU7RBE4IBgAzP"
+         target="_blank" class="btn-watch">
+        🎥 Watch Class
+      </a>
+    </div>
+  </div>
+
+  <!-- LECTURE 3 -->
+  <div class="lecture-box" onclick="toggleLecture('l3','a3')">
+    <div class="lecture-header">
+      <div>3️⃣ India and Its Neighbour — Class 2</div>
+      <div id="a3">▼</div>
+    </div>
+    <div id="l3" class="lecture-meta">
+      <a href="https://us06web.zoom.us/rec/share/hjhZR1x7oVJfnpzKazK7l-4ryNHFeWAvO9MjyTFGCGN1ZaNK0NUJIj0ww7G1Fi3d.tuUMY7aLK8Dewq6n"
+         target="_blank" class="btn-watch">
+        🎥 Watch Class
+      </a>
+    </div>
+  </div>
+
+  <!-- LECTURE 4 -->
+  <div class="lecture-box" onclick="toggleLecture('l4','a4')">
+    <div class="lecture-header">
+      <div>4️⃣ India and Its Neighbour — Class 3</div>
+      <div id="a4">▼</div>
+    </div>
+    <div id="l4" class="lecture-meta">
+      <a href="https://us06web.zoom.us/rec/share/U537QHYbvhsXcZMMTE489fEYWxBM1NLKiAmxVc3tgivLWCYJHuvmC8Nvtx37pJY.7QBt2WsQSM1ULoEp"
+         target="_blank" class="btn-watch">
+        🎥 Watch Class
+      </a>
+    </div>
+  </div>
+
+<!-- LECTURE 5 -->
+<div class="lecture-box" onclick="toggleLecture('l5','a5')">
+  <div class="lecture-header">
+    <div>5️⃣ India and Its Neighbour — Class 4</div>
+    <div id="a5">▼</div>
+  </div>
+  <div id="l5" class="lecture-meta">
+    <a href="https://us06web.zoom.us/rec/share/RmESrUoLH51K6HkcP_nMcZ3mOYrnno6WlULccwHWRMm9_jK3G0j_9GYUhEqf-lRA.Pm-r8LTvA7EDUS1j"
+       target="_blank" class="btn-watch">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 6 -->
+<div class="lecture-box" onclick="toggleLecture('l6','a6')">
+  <div class="lecture-header">
+    <div>6️⃣ India and Its Neighbouring — Class 5</div>
+    <div id="a6">▼</div>
+  </div>
+  <div id="l6" class="lecture-meta">
+    <a href="https://us06web.zoom.us/rec/share/F0z5SL_vcpk59mnl0YJq62lGLOHr_FINmsBRDoNiyfQdP4EYJqrnzw1xtCryL3-3.FSIHndVVXj7p3__p"
+       target="_blank" class="btn-watch">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 7 -->
+<div class="lecture-box" onclick="toggleLecture('l7','a7')">
+  <div class="lecture-header">
+    <div>7️⃣ India and Russia Relation</div>
+    <div id="a7">▼</div>
+  </div>
+  <div id="l7" class="lecture-meta">
+    <a href="https://us06web.zoom.us/rec/share/XWQbcfvHb-pzH4mdR5KQkQ7L7BE0En34Jv3JdSAW-sciI-ZkQ3J05z7qG_F5zZuD.zgFMmsn1-GtK-0XJ" 
+       target="_blank" class="btn-watch">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 8 -->
+<div class="lecture-box" onclick="toggleLecture('l8','a8')">
+  <div class="lecture-header">
+    <div>8️⃣ India USA Relation</div>
+    <div id="a8">▼</div>
+  </div>
+  <div id="l8" class="lecture-meta">
+    <a href="https://us06web.zoom.us/rec/share/wsUTawZxThnaUtPJyR7V9MRBGSGf6Ep-zrdHx8GwycKEKfAjJ-5xp-4DN-wLWQMh.nBkOjHaIzPUmGExT"
+       target="_blank" class="btn-watch">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 9 -->
+<div class="lecture-box" onclick="toggleLecture('l9','a9')">
+  <div class="lecture-header">
+    <div>9️⃣ India – Israel Relation & Report Discussion</div>
+    <div id="a9">▼</div>
+  </div>
+  <div id="l9" class="lecture-meta">
+    <a href="https://us06web.zoom.us/rec/share/JhysuBB3pm7QmEDYcYmo5aA7qIxObVYF_SUIGYb9jkXEOplrgxtI-gjhvPoNg_3I.i9uVptmaT_Ms70vj"
+       target="_blank" class="btn-watch">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 10 -->
+<div class="lecture-box" onclick="toggleLecture('l10','a10')">
+  <div class="lecture-header">
+    <div>🔟 Essay Discussion & Multilateral Institution – World Bank</div>
+    <div id="a10">▼</div>
+  </div>
+  <div id="l10" class="lecture-meta">
+    <a href="https://us06web.zoom.us/rec/share/s_UQa2VT528iIGkHfbKE8fTfbE0xc73IQj0DxRt2xLPxgNEjQkqqh1L42FaIDXwe.f21b6M3oOtpenOPD"
+       target="_blank" class="btn-watch">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 11 -->
+<div class="lecture-box" onclick="toggleLecture('l11','a11')">
+  <div class="lecture-header">
+    <div>1️⃣1️⃣ Report & Argument Discussion – Multilateral Institution IMF</div>
+    <div id="a11">▼</div>
+  </div>
+  <div id="l11" class="lecture-meta">
+    <a href="https://us06web.zoom.us/rec/share/_7FO_6zvkf9VAjvOygAqdAi19kC5RBNgdlQJYW_-2mx7_1D2g0dToUyTYnUgWouo.fJNXVp6yHbX8JsyM"
+       target="_blank" class="btn-watch">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 12 -->
+<div class="lecture-box" onclick="toggleLecture('l12','a12')">
+  <div class="lecture-header">
+    <div>1️⃣2️⃣ Multilateral Institution WTO & Argument Writing Sample</div>
+    <div id="a12">▼</div>
+  </div>
+  <div id="l12" class="lecture-meta">
+    <a href="https://us06web.zoom.us/rec/share/5Rxw-U8QBFuGooqSJxx7QPCYb7oM41Rvh-sDtHEHBQtNmf6GHjHEupbumj167QAt.-VCw-0m6p5F6ih4z"
+       target="_blank" class="btn-watch">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 13 -->
+<div class="lecture-box" onclick="toggleLecture('l13','a13')">
+  <div class="lecture-header">
+    <div>1️⃣3️⃣ WHO, UN & Essay Template Discussion</div>
+    <div id="a13">▼</div>
+  </div>
+  <div id="l13" class="lecture-meta">
+    <a href="https://us06web.zoom.us/rec/share/6-wUB_GeqfV1Iaf_MDlfvDWIYRuRih69oyy5-hJagoxv8XAGU94SCcdFGlykjNuD.SHatQUAboXUURIRr"
+       target="_blank" class="btn-watch">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+
+</div>
+
+<a href="dashboard.html" class="btn-back">⬅ Back to Dashboard</a>
+
+<footer>✨ Designed by <strong>Aditya Shirke</strong></footer>
+
+<script>
+function toggleLecture(id, arrow){
+  document.querySelectorAll('.lecture-meta').forEach(el=>{
+    if(el.id!==id) el.classList.remove('active')
+  })
+  document.querySelectorAll('[id^="a"]').forEach(a=>{
+    if(a.id!==arrow) a.textContent='▼'
+  })
+  const el=document.getElementById(id)
+  const ar=document.getElementById(arrow)
+  const open=el.classList.toggle('active')
+  ar.textContent=open?'▲':'▼'
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>📘 Maths - Lecture Series</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%}
+
+    body{
+      font-family:"Poppins",sans-serif;
+      background: radial-gradient(circle at 12% 18%, #002f4b, #007d9c 35%, #00b4db 100%);
+      color:#fff;
+      min-height:100vh;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      padding:40px 18px;
+      position:relative;
+      overflow-x:hidden;
+    }
+
+    body::before{
+      content:"";
+      position:absolute;
+      top:-120px;
+      right:-140px;
+      width:480px;
+      height:480px;
+      background:radial-gradient(circle, rgba(0,229,255,0.14), transparent 60%);
+      filter:blur(110px);
+      z-index:0;
+      animation: floatGlow 10s ease-in-out infinite alternate;
+    }
+    @keyframes floatGlow{
+      0%{transform:translate(0,0)}
+      100%{transform:translate(-220px,160px)}
+    }
+
+    h1{
+      z-index:1;
+      font-size:2.6rem;
+      text-align:center;
+      margin-bottom:10px;
+      background:linear-gradient(90deg,#00f2fe,#4facfe,#43e97b);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+      letter-spacing:1px;
+    }
+
+    .subtitle{
+      z-index:1;
+      margin-bottom:30px;
+      opacity:.95;
+    }
+
+    .container{
+      width:100%;
+      max-width:920px;
+      z-index:1;
+      display:flex;
+      flex-direction:column;
+      gap:20px;
+    }
+
+    .lecture-box{
+      background:rgba(255,255,255,0.06);
+      border:1px solid rgba(255,255,255,0.10);
+      border-radius:18px;
+      padding:20px 26px;
+      backdrop-filter:blur(10px);
+      box-shadow:0 8px 30px rgba(0,0,0,0.35);
+      transition:.3s;
+      cursor:pointer;
+    }
+
+    .lecture-box:hover{
+      transform:translateY(-8px);
+      box-shadow:0 18px 50px rgba(0,214,255,0.14);
+      border-color:rgba(0,214,255,0.28);
+    }
+
+    .lecture-header{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      font-size:1.15rem;
+      font-weight:600;
+      color:#dffeff;
+    }
+
+    .lecture-meta{
+      margin-top:12px;
+      display:none;
+      animation:fadeIn .3s ease;
+    }
+    .lecture-meta.active{display:block}
+
+    @keyframes fadeIn{
+      from{opacity:0;transform:translateY(-6px)}
+      to{opacity:1;transform:translateY(0)}
+    }
+
+    .btn-watch{
+      display:inline-block;
+      margin-top:14px;
+      padding:11px 26px;
+      border-radius:30px;
+      text-decoration:none;
+      font-weight:700;
+      background:linear-gradient(135deg,#00f2fe,#43e97b);
+      color:#002b2b;
+      transition:.2s;
+    }
+    .btn-watch:hover{transform:scale(1.05)}
+
+    .btn-back{
+      margin-top:30px;
+      padding:10px 26px;
+      border-radius:28px;
+      background:linear-gradient(135deg,#006a86,#00b4db);
+      color:#fff;
+      text-decoration:none;
+      font-weight:700;
+    }
+
+    footer{
+      margin-top:40px;
+      opacity:.8;
+      font-size:.9rem;
+      z-index:1;
+    }
+
+    @media(max-width:720px){
+      h1{font-size:2rem}
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>📘 Maths — Lecture Series</h1>
+<div class="subtitle">Baat Cheet | Recorded Classes</div>
+
+<div class="container">
+
+  <!-- TEMPLATE -->
+  <!-- REPEAT FOR ALL LECTURES -->
+
+  <div class="lecture-box" onclick="toggleLecture('l1','a1')">
+    <div class="lecture-header">
+      <div>1️⃣ Percentage - Class 1</div>
+      <div id="a1">▼</div>
+    </div>
+    <div id="l1" class="lecture-meta">
+      <a class="btn-watch" target="_blank"
+         href="https://us06web.zoom.us/rec/share/IbCBywGgKwJQNXjN3GF5l7YxmpknOKqIcazi_cxTzRloTSKbvugkTHTvxJeZjMcM.l8P7kShToCoE4gXL">
+        🎥 Watch Class
+      </a>
+    </div>
+  </div>
+
+  <div class="lecture-box" onclick="toggleLecture('l2','a2')">
+    <div class="lecture-header">
+      <div>2️⃣ Percentage - Class 2</div>
+      <div id="a2">▼</div>
+    </div>
+    <div id="l2" class="lecture-meta">
+      <a class="btn-watch" target="_blank"
+         href="https://us06web.zoom.us/rec/share/FjBAdX1f6yM3EXW-fhXAoZwsiqNhj9YmY0XD2zdGQq6EFdVkIhOaXa0fJvjAbaKG.XGOhKfdLoyo2YtZI">
+        🎥 Watch Class
+      </a>
+    </div>
+  </div>
+
+  <!-- LECTURE 3 -->
+<div class="lecture-box" onclick="toggleLecture('l3','a3')">
+  <div class="lecture-header">
+    <div>3️⃣ Percentage - Class 3</div>
+    <div id="a3">▼</div>
+  </div>
+  <div id="l3" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/A3WAQKhVn-_axkmHKL1XX3tmiNIUknmdF2rDMHhZaV2V6ERcHxeWuDkeIkLV6-1D.GfBFQ1yGtdQtJiQa">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 4 -->
+<div class="lecture-box" onclick="toggleLecture('l4','a4')">
+  <div class="lecture-header">
+    <div>4️⃣ Percentage - Class 4</div>
+    <div id="a4">▼</div>
+  </div>
+  <div id="l4" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/TNO-py0x91CA2BxebWqh6kT-5vQmzNJQec0fume05-3V2i4SM1oTiyTqcBIUqVXH.9WLEyYXXTrKcssXQ">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 5 -->
+<div class="lecture-box" onclick="toggleLecture('l5','a5')">
+  <div class="lecture-header">
+    <div>5️⃣ Ratio + Practice Sheet</div>
+    <div id="a5">▼</div>
+  </div>
+  <div id="l5" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/d-qVphYnX8VSUONoh3Twd8DdX40BPcb6YznSBf3osi8ILr7T23T8IC9uMkLNtOGY.2fgB7OF-4Ipq6Via">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 6 -->
+<div class="lecture-box" onclick="toggleLecture('l6','a6')">
+  <div class="lecture-header">
+    <div>6️⃣ Ratio - Class 2</div>
+    <div id="a6">▼</div>
+  </div>
+  <div id="l6" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/rTXSmggYk1L6r8XQHICPgIgWo-E-y6-dEktU6FtMdKV_8zA8RRbIqAEANz-5j4xm.N2xsAOOY5Nt0LtQp">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 7 -->
+<div class="lecture-box" onclick="toggleLecture('l7','a7')">
+  <div class="lecture-header">
+    <div>7️⃣ Ratio - Class 3</div>
+    <div id="a7">▼</div>
+  </div>
+  <div id="l7" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/MyjIRYHtS9los9vHBOyfTqb6jy4-_2QZu_634cOoPHl4TwqE-MpiY0KUFm4gIZ-P.Ok5KAizj6wUrtK30">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 8 -->
+<div class="lecture-box" onclick="toggleLecture('l8','a8')">
+  <div class="lecture-header">
+    <div>8️⃣ Profit and Loss - Class 1</div>
+    <div id="a8">▼</div>
+  </div>
+  <div id="l8" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/E8i1xVVmq6NokqVpSzVtc1P7s3b9TgSrV254SRMkFE6WP1eYCSvDs4l0_E1JIjTa.t1rugvIGSd97AjW2">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 9 -->
+<div class="lecture-box" onclick="toggleLecture('l9','a9')">
+  <div class="lecture-header">
+    <div>9️⃣ Profit and Loss - Doubt Session</div>
+    <div id="a9">▼</div>
+  </div>
+  <div id="l9" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/MAXQCYgRAhlOGwws1ID9TLj7gdqY5k9xzoO1zoLZrTDBPF8cxCLhB6TgSw2IvuNz.OoFVIhmBUXF6BW9w">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 10 -->
+<div class="lecture-box" onclick="toggleLecture('l10','a10')">
+  <div class="lecture-header">
+    <div>🔟 Simple Interest - Class 1</div>
+    <div id="a10">▼</div>
+  </div>
+  <div id="l10" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/D0l3uW5pngc4Im7Sozvi9sipoGdeUBnwpO0WFDfGGnd54ZAR7QWN2wtljsov4cQY.ofMxatZzRXmi0TTy">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 11 -->
+<div class="lecture-box" onclick="toggleLecture('l11','a11')">
+  <div class="lecture-header">
+    <div>1️⃣1️⃣ Percentage - Doubt Class</div>
+    <div id="a11">▼</div>
+  </div>
+  <div id="l11" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/qEonpNN7qPFGKiqclf8yhRBQmLSjzNlPMYoK55kg2Q4yZfp6G7Wm7AbOrNt1G3Z3.qWzKpXp08iSG13jI">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 12 -->
+<div class="lecture-box" onclick="toggleLecture('l12','a12')">
+  <div class="lecture-header">
+    <div>1️⃣2️⃣ Ratio - Doubt Class</div>
+    <div id="a12">▼</div>
+  </div>
+  <div id="l12" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/UVw8-y-BlS2W7tNFEvroZp8ca4SKoTeO7Hjz_7xWZKADBo0Qr3COpJ6ML4P1AW5Q.k5AfaNqC8jOwaNcY">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 13 -->
+<div class="lecture-box" onclick="toggleLecture('l13','a13')">
+  <div class="lecture-header">
+    <div>1️⃣3️⃣ SI & Profit and Loss - Doubt Session</div>
+    <div id="a13">▼</div>
+  </div>
+  <div id="l13" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/2DtUpKWl-96tPfqFUzd-2mXWtz_ajeXZ0t18y5gYNvDN55YoWzVjnyGzNusasP3W.5daM-0pfG6dY9JDu">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 14 -->
+<div class="lecture-box" onclick="toggleLecture('l14','a14')">
+  <div class="lecture-header">
+    <div>1️⃣4️⃣ CI + SI - Doubt</div>
+    <div id="a14">▼</div>
+  </div>
+  <div id="l14" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/NadQCyheOriqEPSiPbbEhEo10bxxHpzxcnH0OpPjB6YeX9YixpLT62CaihWw0J-6.ilRmuEMh9CP0bhML">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 15 -->
+<div class="lecture-box" onclick="toggleLecture('l15','a15')">
+  <div class="lecture-header">
+    <div>1️⃣5️⃣ CI - Question Session</div>
+    <div id="a15">▼</div>
+  </div>
+  <div id="l15" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/NadQCyheOriqEPSiPbbEhEo10bxxHpzxcnH0OpPjB6YeX9YixpLT62CaihWw0J-6.ilRmuEMh9CP0bhML">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 16 -->
+<div class="lecture-box" onclick="toggleLecture('l16','a16')">
+  <div class="lecture-header">
+    <div>1️⃣6️⃣ CI - Doubt Class</div>
+    <div id="a16">▼</div>
+  </div>
+  <div id="l16" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/bmdV2bkm9caKdIY6iwpeiTKXCRapCSkFTqLRnztj-dRW2g8NHS2nGX-pp7f8H72v.XobQ6AlHHradH3RI">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 17 -->
+<div class="lecture-box" onclick="toggleLecture('l17','a17')">
+  <div class="lecture-header">
+    <div>1️⃣7️⃣ Speed, Distance and Time - Class 1</div>
+    <div id="a17">▼</div>
+  </div>
+  <div id="l17" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/7v8BiXUg-0Yyn2JQz0QueElnDjIhLjckNB6wMrf_Et5g0605F5a0U0IOPNaH9E71.EXTv6iRfLe70lFdK">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 18 -->
+<div class="lecture-box" onclick="toggleLecture('l18','a18')">
+  <div class="lecture-header">
+    <div>1️⃣8️⃣ Speed, Distance and Time - Class 2</div>
+    <div id="a18">▼</div>
+  </div>
+  <div id="l18" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/OfQ9YDrE1npZ-FDIho-eD9uSUXm5rPh7NOhnJOyqt6gnTEWPZft7DgKqETN5-Uc3.11ZTh9t9HreyOXfw">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 19 -->
+<div class="lecture-box" onclick="toggleLecture('l19','a19')">
+  <div class="lecture-header">
+    <div>1️⃣9️⃣ Speed, Distance and Time - Type 1-4</div>
+    <div id="a19">▼</div>
+  </div>
+  <div id="l19" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/5pTcKNt10xoX-HM3WpLMr_Skkh99IbNR25o34Xi1aMyBlvrCAySV_RBojxX30fgk.zI1qHwJ6NS952iEp">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 20 -->
+<div class="lecture-box" onclick="toggleLecture('l20','a20')">
+  <div class="lecture-header">
+    <div>2️⃣0️⃣ Boat and Stream & SDT - Type 5</div>
+    <div id="a20">▼</div>
+  </div>
+  <div id="l20" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/LIeEjwv73uV_7ILHs9VsXS-WbpxY4aEb0erewCToeJ2y2wBEUDco9BkApVfqhRRk.QbRswrCeeq75KYm9">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+<!-- LECTURE 21 -->
+<div class="lecture-box" onclick="toggleLecture('l21','a21')">
+  <div class="lecture-header">
+    <div>2️⃣1️⃣ SDT - Complete</div>
+    <div id="a21">▼</div>
+  </div>
+  <div id="l21" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/0NMviAc9xVyrdq-yKk3mzh3GVhAkEh5dgLIhPsl6-b7MBP86vsvICIGC4x5fxT6G.50AwwggD7gcUvd-f">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 22 -->
+<div class="lecture-box" onclick="toggleLecture('l22','a22')">
+  <div class="lecture-header">
+    <div>2️⃣2️⃣ Boat and Streams - Doubt</div>
+    <div id="a22">▼</div>
+  </div>
+  <div id="l22" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/nW95Eshp28r5rDH2nyeZ56QkITO7kyDHq0vw3cFH5v2HabuLm_OMY3oI2u06wuhK.qcHgjO4Z_irO0Mew">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 23 -->
+<div class="lecture-box" onclick="toggleLecture('l23','a23')">
+  <div class="lecture-header">
+    <div>2️⃣3️⃣ Time & Work - Class 1</div>
+    <div id="a23">▼</div>
+  </div>
+  <div id="l23" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/shKhxRbl9z2HVNcY4Ly_GgmACZ-8CzkEDnXbuR4wjE_sZRs6IGCsbZYfUmh9fnyX.WdekCJPThlORVL6l">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 24 -->
+<div class="lecture-box" onclick="toggleLecture('l24','a24')">
+  <div class="lecture-header">
+    <div>2️⃣4️⃣ Time & Work - Class 2</div>
+    <div id="a24">▼</div>
+  </div>
+  <div id="l24" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/dhC9Mh09MCnmyJcZNc2wFUZjatDdvFJsR61VEOiL4ZMZVXlt81QF4dssESA8tHF9.VRWdOxLFrgdvldJv">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 25 -->
+<div class="lecture-box" onclick="toggleLecture('l25','a25')">
+  <div class="lecture-header">
+    <div>2️⃣5️⃣ Time & Work - Class 3</div>
+    <div id="a25">▼</div>
+  </div>
+  <div id="l25" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/NQki2HoQ9XRlr_tHSZHLDMmZec-IzKsC8Z96zLTwWsp_R0bW0OOjMlgPZCxb8FuV.DqLSZzBe0yNafb8k">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 26 -->
+<div class="lecture-box" onclick="toggleLecture('l26','a26')">
+  <div class="lecture-header">
+    <div>2️⃣6️⃣ Pipe & Cistern - Class 1</div>
+    <div id="a26">▼</div>
+  </div>
+  <div id="l26" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/WNHTCKegzGjs1teIzML77sf2vCKl2mna0AQWT7flqf6ksjPuMlNrBcP8H0jpZQYW._6NTI_PPlexsfjCO">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 27 -->
+<div class="lecture-box" onclick="toggleLecture('l27','a27')">
+  <div class="lecture-header">
+    <div>2️⃣7️⃣ Area and Perimeter - Class 1</div>
+    <div id="a27">▼</div>
+  </div>
+  <div id="l27" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/eLy3ekzdgdQdY0d4zwyH4hUu8Lt5Dp5MwoGegCp1ZIAV-D_5QJ5FmfcPNjfxjPTa.8xNoD8FmMT6nLB29">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 28 -->
+<div class="lecture-box" onclick="toggleLecture('l28','a28')">
+  <div class="lecture-header">
+    <div>2️⃣8️⃣ Area and Perimeter - Class 2</div>
+    <div id="a28">▼</div>
+  </div>
+  <div id="l28" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/ScjjBuCMj64tzamzUSzUP5MRtgbkt2Yeh4OaCTmlkXpCRmC08w6mekhJfLDZi9Y.W8h-x4_Bjwi2o9e3">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 29 -->
+<div class="lecture-box" onclick="toggleLecture('l29','a29')">
+  <div class="lecture-header">
+    <div>2️⃣9️⃣ Height and Distance - Class 1</div>
+    <div id="a29">▼</div>
+  </div>
+  <div id="l29" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/IF5060hRouPfz3EE7eJ17RR_L8AxWAgUib08D8yMisaHiDm7hhJnBItXUFWANCw.gbByTAjr-HI-qxnD">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 30 -->
+<div class="lecture-box" onclick="toggleLecture('l30','a30')">
+  <div class="lecture-header">
+    <div>3️⃣0️⃣ Height and Distance - Class 2 + Area and Perimeter Doubts</div>
+    <div id="a30">▼</div>
+  </div>
+  <div id="l30" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/pMKcO_iMWHC97taxmU1ntHwGGZKwzUm2O89ymBsbqryGGyWzZELjp4nBcJPc-hCB.q9n0IXc_RiQIjZeo">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 31 -->
+<div class="lecture-box" onclick="toggleLecture('l31','a31')">
+  <div class="lecture-header">
+    <div>3️⃣1️⃣ Number System - Class 1</div>
+    <div id="a31">▼</div>
+  </div>
+  <div id="l31" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/tUNC1eKhSpjIQAtF-Pudb5_0oVC06YG0e-fMVlz-NqzWQa1i3i3NErfT504mJKzC.89HW-ljewMYgfNl7">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 32 -->
+<div class="lecture-box" onclick="toggleLecture('l32','a32')">
+  <div class="lecture-header">
+    <div>3️⃣2️⃣ Number System - Divisibility + Height & Distance Doubt</div>
+    <div id="a32">▼</div>
+  </div>
+  <div id="l32" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/gpHVvuHMSnq18xupejvvKYWdApwktD2gRjIutssOHtei9QYW0yH_q_xhdfRWMv19.5SeiklNgoS_pGiY9">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 33 -->
+<div class="lecture-box" onclick="toggleLecture('l33','a33')">
+  <div class="lecture-header">
+    <div>3️⃣3️⃣ Number System - Fraction & Bar + Height & Distance</div>
+    <div id="a33">▼</div>
+  </div>
+  <div id="l33" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/FGQwmtCNag_FA4F1gDf0fNv_esE6WZvKTR6SxUbcc7xkrmnX0eWyVFBzmEXWUjWf.T6lNk1JJxvGRZJyS">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 34 -->
+<div class="lecture-box" onclick="toggleLecture('l34','a34')">
+  <div class="lecture-header">
+    <div>3️⃣4️⃣ Number System - Remainder Theorem</div>
+    <div id="a34">▼</div>
+  </div>
+  <div id="l34" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/q4sjWeAoz40KIwQDj5eveALpOD2n4CigvBgIckeYncIfxXM2eBtQcj27kD9wc4Pz.DJAwn7FW_cEoclDd">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 35 -->
+<div class="lecture-box" onclick="toggleLecture('l35','a35')">
+  <div class="lecture-header">
+    <div>3️⃣5️⃣ Number System - Remainder Theorem + Doubts</div>
+    <div id="a35">▼</div>
+  </div>
+  <div id="l35" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/C2nrzb-NwClYtVrll1Yl-oNCHs7zIBz3WCO7B3fg4PfdFghc3gdy90BsKLRdGlrr.RFZi-fz_XFv3FCyf">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 36 -->
+<div class="lecture-box" onclick="toggleLecture('l36','a36')">
+  <div class="lecture-header">
+    <div>3️⃣6️⃣ Average - Class 1</div>
+    <div id="a36">▼</div>
+  </div>
+  <div id="l36" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/YATVx6OSCm-e02NbFuuC89q1klSLu3GV1zVAOl7n15f_hS-K1ImD6EkFrf7dS0FP.cQMHXduomtZor3Sk">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 37 -->
+<div class="lecture-box" onclick="toggleLecture('l37','a37')">
+  <div class="lecture-header">
+    <div>3️⃣7️⃣ HCF and LCM</div>
+    <div id="a37">▼</div>
+  </div>
+  <div id="l37" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/yRo8NeF3sW0fWBHZ-Yi6iMlyWC88bweJ4DxEDMTQiS8lcIi71FxzuvwwLRB1gfbD.IgjcOhbvrsRNolNn">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+
+  <!-- SAME PATTERN CONTINUES -->
+  <!-- ALL YOUR OTHER LECTURES CAN BE ADDED EXACTLY LIKE THIS -->
+
+</div>
+
+<a href="dashboard.html" class="btn-back">⬅ Back to Dashboard</a>
+
+<footer>✨ Designed by <strong>Aditya Shirke</strong></footer>
+
+<script>
+function toggleLecture(id, arrow){
+  document.querySelectorAll('.lecture-meta').forEach(el=>{
+    if(el.id!==id) el.classList.remove('active')
+  })
+  document.querySelectorAll('[id^="a"]').forEach(a=>{
+    if(a.id!==arrow) a.textContent='▼'
+  })
+
+  const el=document.getElementById(id)
+  const ar=document.getElementById(arrow)
+  const open=el.classList.toggle('active')
+  ar.textContent=open?'▲':'▼'
+}
+</script>
+
+</body>
+</html>

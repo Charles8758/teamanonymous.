@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>🧠 Reasoning - Lecture Series</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    html,body{height:100%}
+
+    body{
+      font-family:Poppins,sans-serif;
+      background:radial-gradient(circle at 12% 18%, #002f4b, #007d9c 35%, #00b4db 100%);
+      color:#fff;
+      min-height:100vh;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      padding:40px 18px;
+      overflow-x:hidden;
+    }
+
+    h1{
+      font-size:2.6rem;
+      margin-bottom:12px;
+      background:linear-gradient(90deg,#00f2fe,#4facfe,#43e97b);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+    }
+
+    .subtitle{margin-bottom:30px;opacity:.95}
+
+    .container{
+      width:100%;
+      max-width:920px;
+      display:flex;
+      flex-direction:column;
+      gap:20px;
+    }
+
+    .lecture-box{
+      background:rgba(255,255,255,.06);
+      border:1px solid rgba(255,255,255,.1);
+      border-radius:18px;
+      padding:20px 26px;
+      cursor:pointer;
+    }
+
+    .lecture-header{
+      display:flex;
+      justify-content:space-between;
+      font-size:1.15rem;
+      font-weight:600;
+    }
+
+    .lecture-meta{
+      display:none;
+      margin-top:12px;
+    }
+
+    .lecture-meta.active{display:block}
+
+    .btn-watch{
+      display:inline-block;
+      margin-top:14px;
+      padding:11px 26px;
+      border-radius:30px;
+      text-decoration:none;
+      font-weight:700;
+      background:linear-gradient(135deg,#00f2fe,#43e97b);
+      color:#003;
+    }
+
+    .btn-back{
+      margin-top:30px;
+      padding:10px 26px;
+      border-radius:28px;
+      background:linear-gradient(135deg,#006a86,#00b4db);
+      color:#fff;
+      text-decoration:none;
+      font-weight:700;
+    }
+
+    footer{margin-top:35px;opacity:.8}
+  </style>
+</head>
+
+<body>
+
+<h1>🧠 Reasoning — Lecture Series</h1>
+<div class="subtitle">Clear concepts, practice & recordings</div>
+
+<div class="container">
+<!-- LECTURE 1 -->
+<div class="lecture-box" onclick="toggleLecture('l1','a1')">
+  <div class="lecture-header">
+    <span>1️⃣ Introduction to Reasoning</span>
+    <span id="a1">▼</span>
+  </div>
+  <div id="l1" class="lecture-meta">
+    <a class="btn-watch" target="_blank" href="#">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 2 -->
+<div class="lecture-box" onclick="toggleLecture('l2','a2')">
+  <div class="lecture-header">
+    <span>2️⃣ Analogy</span>
+    <span id="a2">▼</span>
+  </div>
+  <div id="l2" class="lecture-meta">
+    <a class="btn-watch" target="_blank" href="#">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 3 -->
+<div class="lecture-box" onclick="toggleLecture('l3','a3')">
+  <div class="lecture-header">
+    <span>3️⃣ Classification</span>
+    <span id="a3">▼</span>
+  </div>
+  <div id="l3" class="lecture-meta">
+    <a class="btn-watch" target="_blank" href="#">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 4 -->
+<div class="lecture-box" onclick="toggleLecture('l4','a4')">
+  <div class="lecture-header">
+    <span>4️⃣ Coding–Decoding</span>
+    <span id="a4">▼</span>
+  </div>
+  <div id="l4" class="lecture-meta">
+    <a class="btn-watch" target="_blank" href="#">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 5 -->
+<div class="lecture-box" onclick="toggleLecture('l5','a5')">
+  <div class="lecture-header">
+    <span>5️⃣ Direction Sense</span>
+    <span id="a5">▼</span>
+  </div>
+  <div id="l5" class="lecture-meta">
+    <a class="btn-watch" target="_blank" href="#">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 6 -->
+<div class="lecture-box" onclick="toggleLecture('l6','a6')">
+  <div class="lecture-header">
+    <span>6️⃣ Blood Relation</span>
+    <span id="a6">▼</span>
+  </div>
+  <div id="l6" class="lecture-meta">
+    <a class="btn-watch" target="_blank" href="#">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 7 -->
+<div class="lecture-box" onclick="toggleLecture('l7','a7')">
+  <div class="lecture-header">
+    <span>7️⃣ Ranking</span>
+    <span id="a7">▼</span>
+  </div>
+  <div id="l7" class="lecture-meta">
+    <a class="btn-watch" target="_blank" href="#">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 8 -->
+<div class="lecture-box" onclick="toggleLecture('l8','a8')">
+  <div class="lecture-header">
+    <span>8️⃣ Ranking — Doubt Class</span>
+    <span id="a8">▼</span>
+  </div>
+  <div id="l8" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/zCUET6f6m4kQJ8-iFVCprNdg7lEkmvsrDnfaV3axsD-2wpY6CDiA49e7AOyPn1Yk.30P2DU56jlAByKZc">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 9 -->
+<div class="lecture-box" onclick="toggleLecture('l9','a9')">
+  <div class="lecture-header">
+    <span>9️⃣ Dice</span>
+    <span id="a9">▼</span>
+  </div>
+  <div id="l9" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/SdbvS6FBT8uZbCBH_GHWzJYQrxPxLSlo0LVjwfvszL4JWPoo664xjiKTLBEJVNJI.QkU5giSghPV4xD_v">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 10 -->
+<div class="lecture-box" onclick="toggleLecture('l10','a10')">
+  <div class="lecture-header">
+    <span>🔟 Venn Diagram</span>
+    <span id="a10">▼</span>
+  </div>
+  <div id="l10" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/XdXUxK8a-VykxexsuaTCWmiJ67EAKsRSK1xGkUAyVD3LPgwgpRxz6iuwYABURoqd.N3NgpGq0UDdF1G7z">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 11 -->
+<div class="lecture-box" onclick="toggleLecture('l11','a11')">
+  <div class="lecture-header">
+    <span>1️⃣1️⃣ Venn Diagram + Syllogism</span>
+    <span id="a11">▼</span>
+  </div>
+  <div id="l11" class="lecture-meta">
+    <a class="btn-watch" target="_blank"
+       href="https://us06web.zoom.us/rec/share/zCUET6f6m4kQJ8-iFVCprNdg7lEkmvsrDnfaV3axsD-2wpY6CDiA49e7AOyPn1Yk.30P2DU56jlAByKZc">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+
+</div>
+
+<a class="btn-back" href="dashboard.html">⬅ Back to Dashboard</a>
+<footer>✨ Designed by <b>Aditya Shirke</b></footer>
+
+<script>
+  function toggleLecture(id, arrowId){
+    const content=document.getElementById(id);
+    const arrow=document.getElementById(arrowId);
+    const open=content.classList.contains("active");
+
+    document.querySelectorAll(".lecture-meta").forEach(e=>e.classList.remove("active"));
+    document.querySelectorAll("[id^='a']").forEach(a=>a.textContent="▼");
+
+    if(!open){
+      content.classList.add("active");
+      arrow.textContent="▲";
+    }
+  }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🖤 Baat Cheet – Lecture Series</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    html,body{height:100%}
+
+    body{
+      font-family:"Poppins",sans-serif;
+      background:radial-gradient(circle at top,#111 0%,#000 60%);
+      color:#eaeaea;
+      min-height:100vh;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      padding:40px 18px;
+      position:relative;
+      overflow-x:hidden;
+    }
+
+    body::before{
+      content:"";
+      position:absolute;
+      top:-120px;
+      right:-120px;
+      width:420px;
+      height:420px;
+      background:radial-gradient(circle,rgba(0,255,255,0.18),transparent 65%);
+      filter:blur(120px);
+      animation:floatGlow 12s ease-in-out infinite alternate;
+      z-index:0;
+    }
+
+    @keyframes floatGlow{
+      0%{transform:translate(0,0)}
+      100%{transform:translate(-260px,200px)}
+    }
+
+    h1{
+      font-size:2.6rem;
+      margin-bottom:35px;
+      text-align:center;
+      background:linear-gradient(90deg,#00fff0,#00c6ff,#7cffcb);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+      letter-spacing:1px;
+      z-index:1;
+    }
+
+    .lecture-box{
+      width:100%;
+      max-width:820px;
+      background:rgba(255,255,255,0.04);
+      border:1px solid rgba(255,255,255,0.08);
+      border-radius:18px;
+      padding:22px 26px;
+      backdrop-filter:blur(12px);
+      box-shadow:0 10px 35px rgba(0,0,0,0.8);
+      transition:.3s;
+      cursor:pointer;
+      margin-bottom:22px;
+      z-index:1;
+    }
+
+    .lecture-box:hover{
+      transform:translateY(-8px);
+      border-color:rgba(0,255,255,0.35);
+      box-shadow:0 20px 55px rgba(0,255,255,0.25);
+    }
+
+    .lecture-header{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      font-size:1.2rem;
+      font-weight:600;
+      color:#caffff;
+    }
+
+    .lecture-content{
+      display:none;
+      margin-top:16px;
+      color:#d1d5db;
+      animation:fadeIn .3s ease;
+    }
+
+    .lecture-content.active{display:block}
+
+    @keyframes fadeIn{
+      from{opacity:0;transform:translateY(-6px)}
+      to{opacity:1;transform:translateY(0)}
+    }
+
+    .btn-watch{
+      display:inline-block;
+      margin-top:16px;
+      padding:11px 26px;
+      border-radius:30px;
+      text-decoration:none;
+      font-weight:700;
+      background:linear-gradient(135deg,#00fff0,#00c6ff);
+      color:#001a1a;
+      box-shadow:0 0 30px rgba(0,255,255,0.4);
+      transition:.2s;
+    }
+
+    .btn-watch:hover{
+      transform:scale(1.06);
+      box-shadow:0 0 45px rgba(0,255,255,0.7);
+    }
+
+    .btn-back{
+      margin-top:40px;
+      padding:10px 26px;
+      border-radius:28px;
+      background:linear-gradient(135deg,#222,#000);
+      color:#fff;
+      text-decoration:none;
+      font-weight:700;
+      border:1px solid rgba(255,255,255,0.15);
+      transition:.2s;
+      z-index:1;
+    }
+
+    .btn-back:hover{
+      transform:scale(1.04);
+      border-color:#00fff0;
+    }
+
+    footer{
+      margin-top:50px;
+      opacity:.7;
+      font-size:.9rem;
+      z-index:1;
+    }
+
+    @media(max-width:720px){
+      h1{font-size:2rem}
+      .lecture-header{font-size:1.05rem}
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>🖤 Baat Cheet – Lecture Series</h1>
+
+<!-- LECTURE 1 -->
+<div class="lecture-box" onclick="toggleLecture('lec1','a1')">
+  <div class="lecture-header">
+    <span>1️⃣ Baat Cheet (Part 1)</span>
+    <span id="a1">▼</span>
+  </div>
+  <div id="lec1" class="lecture-content">
+    <p><strong>Duration:</strong> 45 min</p>
+    <p><strong>Description:</strong> Khooni Rishtein – Episode 1 (Part 1)</p>
+    <a href="https://us06web.zoom.us/rec/share/sEUTOrtFkkjs49vDX8oiqdwDeFxvzHDn3gSMI9rN44SHKdoeLzR16ab3fjWAN2Y.gWcswNHv9gYAYczL?startTime=1761137372000"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- LECTURE 2 -->
+<div class="lecture-box" onclick="toggleLecture('lec2','a2')">
+  <div class="lecture-header">
+    <span>2️⃣ Quick Baat Cheet – Nov 1</span>
+    <span id="a2">▼</span>
+  </div>
+  <div id="lec2" class="lecture-content">
+    <p><strong>Duration:</strong> 50 min</p>
+    <p><strong>Description:</strong> Quick follow-up discussion and continuation.</p>
+    <a href="https://us06web.zoom.us/rec/play/6PcfGNccYMRAFeY6cuI_2vLtgzq2APwGLpXy-YXssP_B9yIk6-3u3R5NjgQIHsTo9yzYgIFvAyCH4C8i.xb9o5tO16h0WGnFg?startTime=1762009439000"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- LECTURE 3 -->
+<div class="lecture-box" onclick="toggleLecture('lec3','a3')">
+  <div class="lecture-header">
+    <span>3️⃣ PREPOMETER ANNOUNCEMENT</span>
+    <span id="a3">▼</span>
+  </div>
+  <div id="lec3" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/N-HlZLJYPNCWGlFhNEpbDh5lD6KuHx87D-_KlYFVBm1x2K_cEY0GhEo2sKeM8jPU.bpUGvdgsj8Ep9Ml8"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+
+<a href="dashboard.html" class="btn-back">⬅ Back to Dashboard</a>
+
+<footer>✨ Designed by <strong>Aditya Shirke</strong></footer>
+
+<script>
+function toggleLecture(id,arrow){
+  document.querySelectorAll('.lecture-content').forEach(el=>{
+    if(el.id!==id) el.classList.remove('active')
+  })
+  document.querySelectorAll('[id^="a"]').forEach(a=>{
+    if(a.id!==arrow) a.textContent='▼'
+  })
+  const el=document.getElementById(id)
+  const ar=document.getElementById(arrow)
+  const open=el.classList.toggle('active')
+  ar.textContent=open?'▲':'▼'
+}
+</script>
+
+</body>
+</html>

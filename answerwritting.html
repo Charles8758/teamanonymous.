@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>🖤 Lecture Series — Black Edition</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    html,body{height:100%}
+
+    body{
+      font-family:"Poppins",sans-serif;
+      background: radial-gradient(circle at top, #111 0%, #000 60%);
+      color:#eaeaea;
+      min-height:100vh;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      padding:40px 18px;
+      position:relative;
+      overflow-x:hidden;
+    }
+
+    body::before{
+      content:"";
+      position:absolute;
+      top:-120px;
+      left:-120px;
+      width:420px;
+      height:420px;
+      background:radial-gradient(circle, rgba(0,255,255,0.18), transparent 65%);
+      filter:blur(120px);
+      z-index:0;
+      animation: floatGlow 12s ease-in-out infinite alternate;
+    }
+
+    @keyframes floatGlow{
+      0%{transform:translate(0,0)}
+      100%{transform:translate(260px,200px)}
+    }
+
+    h1{
+      z-index:1;
+      font-size:2.6rem;
+      text-align:center;
+      margin-bottom:12px;
+      background:linear-gradient(90deg,#00fff0,#00c6ff,#7cffcb);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+      letter-spacing:1px;
+    }
+
+    .subtitle{
+      margin-bottom:30px;
+      opacity:.85;
+      z-index:1;
+    }
+
+    .container{
+      width:100%;
+      max-width:920px;
+      display:flex;
+      flex-direction:column;
+      gap:20px;
+      z-index:1;
+    }
+
+    .lecture-box{
+      background:rgba(255,255,255,0.04);
+      border:1px solid rgba(255,255,255,0.08);
+      border-radius:18px;
+      padding:20px 26px;
+      backdrop-filter:blur(12px);
+      box-shadow:0 10px 35px rgba(0,0,0,0.8);
+      transition:.3s;
+      cursor:pointer;
+    }
+
+    .lecture-box:hover{
+      transform:translateY(-8px);
+      border-color:rgba(0,255,255,0.35);
+      box-shadow:0 20px 55px rgba(0,255,255,0.25);
+    }
+
+    .lecture-header{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      font-size:1.15rem;
+      font-weight:600;
+      color:#caffff;
+    }
+
+    .lecture-meta{
+      margin-top:14px;
+      display:none;
+      animation:fadeIn .3s ease;
+    }
+    .lecture-meta.active{display:block}
+
+    @keyframes fadeIn{
+      from{opacity:0;transform:translateY(-6px)}
+      to{opacity:1;transform:translateY(0)}
+    }
+
+    .btn-watch{
+      display:inline-block;
+      margin-top:14px;
+      padding:11px 26px;
+      border-radius:30px;
+      text-decoration:none;
+      font-weight:700;
+      background:linear-gradient(135deg,#00fff0,#00c6ff);
+      color:#001a1a;
+      box-shadow:0 0 30px rgba(0,255,255,0.4);
+      transition:.2s;
+    }
+
+    .btn-watch:hover{
+      transform:scale(1.06);
+      box-shadow:0 0 45px rgba(0,255,255,0.7);
+    }
+
+    .btn-back{
+      margin-top:30px;
+      padding:10px 26px;
+      border-radius:28px;
+      background:linear-gradient(135deg,#222,#000);
+      color:#fff;
+      text-decoration:none;
+      font-weight:700;
+      border:1px solid rgba(255,255,255,0.15);
+      transition:.2s;
+    }
+    .btn-back:hover{
+      transform:scale(1.04);
+      border-color:#00fff0;
+    }
+
+    footer{
+      margin-top:40px;
+      opacity:.7;
+      font-size:.9rem;
+      z-index:1;
+    }
+
+    @media(max-width:720px){
+      h1{font-size:2rem}
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>🖤 Lecture Series</h1>
+<div class="subtitle">Black Edition • Premium View</div>
+
+<div class="container">
+
+<!-- LECTURE 1 -->
+<div class="lecture-box" onclick="toggleLecture('l1','a1')">
+  <div class="lecture-header">
+    <div>1️⃣ BASIC OF ARGUMENT WRITING</div>
+    <div id="a1">▼</div>
+  </div>
+  <div id="l1" class="lecture-meta">
+    <a href="https://us06web.zoom.us/rec/share/NeWCPTiyonPhxyoF9AEedts-FBSQ61LBFG5ICxbjD_GUMHvrT5S4_wyQ0B9PB_8S.leawoMWQK44EMhnn" 
+       target="_blank" class="btn-watch">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- LECTURE 2 -->
+<div class="lecture-box" onclick="toggleLecture('l2','a2')">
+  <div class="lecture-header">
+    <div>2️⃣ BASIC OF REPORT WRITING</div>
+    <div id="a2">▼</div>
+  </div>
+  <div id="l2" class="lecture-meta">
+    <a href="https://us06web.zoom.us/rec/share/9n_i4PvnqK1100mb-Z92c-_9V6Zf5ywS5k01CJ6AZdq44BhYVRgSY3k_FAxI0YZO.AYx3dS8_8z36dPGR" 
+       target="_blank" class="btn-watch">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+
+</div>
+
+<a href="dashboard.html" class="btn-back">⬅ Back to Dashboard</a>
+
+<footer>✨ Designed by <strong>Aditya Shirke</strong></footer>
+
+<script>
+function toggleLecture(id, arrow){
+  document.querySelectorAll('.lecture-meta').forEach(el=>{
+    if(el.id!==id) el.classList.remove('active')
+  })
+  document.querySelectorAll('[id^="a"]').forEach(a=>{
+    if(a.id!==arrow) a.textContent='▼'
+  })
+  const el=document.getElementById(id)
+  const ar=document.getElementById(arrow)
+  const open=el.classList.toggle('active')
+  ar.textContent=open?'▲':'▼'
+}
+</script>
+
+</body>
+</html>

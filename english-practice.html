@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Baat Cheet – English Practice</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+<style>
+* {margin: 0; padding: 0; box-sizing: border-box;}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #0d0d2b, #1f0066, #4b00a0);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 40px 20px;
+  color: #fff;
+  overflow-x: hidden;
+  position: relative;
+}
+
+body::before {
+  content: '';
+  position: absolute;
+  top: -120px;
+  left: -150px;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, #8b00ff60, transparent 70%);
+  animation: moveGlow 10s ease-in-out infinite alternate;
+  filter: blur(120px);
+  z-index: 0;
+}
+
+@keyframes moveGlow {
+  0% { transform: translate(0, 0); }
+  100% { transform: translate(200px, 150px); }
+}
+
+h1 {
+  font-size: 2.6rem;
+  text-align: center;
+  margin-bottom: 40px;
+  background: linear-gradient(90deg, #ff00ff, #00ffff, #ff8c00);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientMove 6s linear infinite;
+  z-index: 1;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0%; }
+  100% { background-position: 200%; }
+}
+
+.lecture-box {
+  width: 100%;
+  max-width: 800px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 20px;
+  padding: 25px 30px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 8px 30px rgba(255, 0, 255, 0.15);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  position: relative;
+  z-index: 1;
+  margin-bottom: 20px;
+}
+
+.lecture-box:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 12px 40px rgba(255, 0, 255, 0.4);
+  border-color: rgba(255, 0, 255, 0.5);
+}
+
+.lecture-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #ff00ff;
+}
+
+.lecture-content {
+  display: none;
+  margin-top: 15px;
+  color: #d1d5db;
+  font-size: 1rem;
+  animation: fadeIn 0.4s ease;
+}
+
+.lecture-content.active { display: block; }
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(-10px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+.btn-watch {
+  display: inline-block;
+  margin-top: 18px;
+  background: linear-gradient(135deg, #ff00ff, #ff8c00, #00ffff);
+  color: #000;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 12px 30px;
+  border-radius: 35px;
+  font-size: 1rem;
+  box-shadow: 0 0 25px rgba(255, 0, 255, 0.5);
+  transition: all 0.3s ease;
+}
+
+.btn-watch:hover {
+  transform: scale(1.08);
+  background: linear-gradient(135deg, #00ffff, #ff00ff, #ff8c00);
+  box-shadow: 0 0 40px rgba(255, 0, 255, 0.7);
+}
+
+.btn-back {
+  display: inline-block;
+  margin-top: 50px;
+  background: linear-gradient(135deg, #ff00ff, #8a2be2);
+  color: #fff;
+  font-weight: 600;
+  padding: 12px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 25px rgba(255, 0, 255, 0.4);
+}
+
+.btn-back:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 40px rgba(255, 0, 255, 0.6);
+}
+
+footer {
+  margin-top: 60px;
+  font-size: 0.9rem;
+  opacity: 0.7;
+  z-index: 1;
+}
+
+@media (max-width: 600px) {
+  h1 { font-size: 2.2rem; }
+  .lecture-header { font-size: 1.1rem; }
+  .btn-watch { font-size: 0.9rem; padding: 10px 22px; }
+}
+</style>
+</head>
+<body>
+
+<h1>🎬 English Practice – Lecture Series</h1>
+
+<!-- Lecture 1 -->
+<div class="lecture-box" onclick="toggleLecture('lecture1','arrow1')">
+  <div class="lecture-header">
+    <span>1️⃣ ROOT WORD VOCABULARY</span>
+    <i id="arrow1">▼</i>
+  </div>
+  <div id="lecture1" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/zhpsyCC_-ytUUI6KiLrJSZXDVQYuTZ017jrOF2l5x-0LLxh2ynytXEs5ShEfVndw.kBcssDDIPsg98G5n" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 2 -->
+<div class="lecture-box" onclick="toggleLecture('lecture2','arrow2')">
+  <div class="lecture-header">
+    <span>2️⃣ VOCABULARY PYQ CLASS 1</span>
+    <i id="arrow2">▼</i>
+  </div>
+  <div id="lecture2" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/TR-KU7aM4xyxJG7MCEFPnQ9IIhYSmYicmJqQk2WQUGwoL0p-VIQhEsVtCDJ1cg0L.7B8dG0BXkv_JWlb_?startTime=1764339884000" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 3 -->
+<div class="lecture-box" onclick="toggleLecture('lecture3','arrow3')">
+  <div class="lecture-header">
+    <span>3️⃣ VOCABULARY PYQ CLASS 2</span>
+    <i id="arrow3">▼</i>
+  </div>
+  <div id="lecture3" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/o13kZdwRayYHFVYRui-fbfgh_FYNQmR4gjuiE_vtYq3UoOl5uv9TAtUj8rs-ZAEo.8CX5MLkkanmmwaA3" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 4 -->
+<div class="lecture-box" onclick="toggleLecture('lecture4','arrow4')">
+  <div class="lecture-header">
+    <span>4️⃣ ENGLISH TEST 07/12 EXPLANATION</span>
+    <i id="arrow4">▼</i>
+  </div>
+  <div id="lecture4" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/YZRF-2F-flEMSl_xOg1O0NB3g39cXVDuWdqMHpatosSmwKLVGjhnZHrNjaqYPdY.wcNg1KFMsh9x8MgF" target="_blank" class="btn-watch">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- Lecture 5 -->
+<div class="lecture-box" onclick="toggleLecture('lecture5','arrow5')">
+  <div class="lecture-header">
+    <span>5️⃣ ENGLISH FULL MOCK 4 EXPLANATION</span>
+    <i id="arrow5">▼</i>
+  </div>
+  <div id="lecture5" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/gX8hrQoPpPu8Amg-xkworUo-EVrxE-3FXYWvnEh23Q1nA5fIbcZrBaTUFFPT4hCw.CyHCJxpFJrfFU-A1?startTime=1765803638000" target="_blank" class="btn-watch">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- Lecture 6 -->
+<div class="lecture-box" onclick="toggleLecture('lecture6','arrow6')">
+  <div class="lecture-header">
+    <span>6️⃣ ENGLISH FULL MOCK 5 EXPLANATION</span>
+    <i id="arrow6">▼</i>
+  </div>
+  <div id="lecture6" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/I1l1kS9kJ7jX7Ukutx9W4UfBjJJRth2jCcMkdNuYApCwsvUpfvFsSz_2jVljP_Dn.3jtyI6HPTePetfli" target="_blank" class="btn-watch">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- Lecture 7 -->
+<div class="lecture-box" onclick="toggleLecture('lecture7','arrow7')">
+  <div class="lecture-header">
+    <span>7️⃣ ENGLISH FULL MOCK 6 EXPLANATION</span>
+    <i id="arrow7">▼</i>
+  </div>
+  <div id="lecture7" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/0S-Qtm3u9FCqimuQsLMcuJ2zTFyd_EqF6mSr5p4Obj97_CPek8YKknb9M-Ce7OFv.D2T0W713chby5CwY?startTime=1767014316000" target="_blank" class="btn-watch">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<a href="dashboard.html" class="btn-back">⬅ Back to Dashboard</a>
+<footer>💎 Designed by <strong>Aditya Shirke</strong> | Baat Cheet Series</footer>
+
+<script>
+function toggleLecture(id, arrowId){
+  const content = document.getElementById(id);
+  const arrow = document.getElementById(arrowId);
+  content.classList.toggle('active');
+  arrow.textContent = content.classList.contains('active') ? '▲' : '▼';
+}
+</script>
+
+</body>
+</html>

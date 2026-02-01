@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CDS Journey Batches</title>
+
+<!-- 🌐 Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #0a0a0a;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 20px;
+    min-height: 100vh;
+}
+
+.header-section {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.header-section h2 {
+    color: #00e5d8;
+    letter-spacing: 3px;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.header-section h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+.telegram-btn {
+    display: inline-block;
+    margin: 15px 0;
+    padding: 12px 26px;
+    border-radius: 12px;
+    background: linear-gradient(90deg, #0088cc, #00e5d8);
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 25px;
+    width: 100%;
+    max-width: 1000px;
+}
+
+.card {
+    background: rgba(255,255,255,0.05);
+    border-radius: 20px;
+    padding: 22px;
+    text-align: center;
+    border: 1px solid rgba(255,255,255,0.08);
+    box-shadow: 0 10px 30px rgba(0,229,216,0.15);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 14px;
+}
+
+.card h2 {
+    margin: 12px 0;
+}
+
+.btn {
+    margin-top: 12px;
+    padding: 12px 22px;
+    border-radius: 12px;
+    background: linear-gradient(90deg, #3b82f6, #06b6d4);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header-section">
+    <h2>ADITYA</h2>
+    <a href="https://t.me/+jrJpmIe2nDgyNTU1" target="_blank" class="telegram-btn">
+        💬 Join Telegram Group
+    </a>
+    <h1>CDS Journey Batches</h1>
+</div>
+
+<div class="card-container">
+
+    <div class="card">
+        <img src="charlie.png">
+        <h2>Charlie Batch (AFCAT 1 2026)</h2>
+        <p>FREE</p>
+        <button class="btn" onclick="openBatch('charlie-recording.html','CHARLIE26')">
+            ▶️ View Recording
+        </button>
+    </div>
+
+    <div class="card">
+        <img src="alpha.png">
+        <h2>Alpha MATH Batch (CDS 1 2026)</h2>
+        <p>FREE</p>
+        <button class="btn" onclick="openBatch('alpha-recording.html','ALPHA26')">
+            ▶️ View Recording
+        </button>
+    </div>
+
+    <div class="card">
+        <img src="bravo.png">
+        <h2>Bravo MATH Batch (NDA 1 2026)</h2>
+        <p>FREE</p>
+        <button class="btn" onclick="openBatch('bravo-recording.html','BRAVO26')">
+            ▶️ View Recording
+        </button>
+    </div>
+
+    <div class="card">
+        <img src="ota.png">
+        <h2>OTA GATE Batch (CDS 1 2026)</h2>
+        <p>FREE</p>
+        <button class="btn" onclick="openBatch('ota-recording.html','OTA26')">
+            ▶️ View Recording
+        </button>
+    </div>
+
+    <div class="card">
+        <img src="zulumaths.png">
+        <h2>Zulu MATHS Batch (CDS 2 2025)</h2>
+        <p>FREE</p>
+        <button class="btn" onclick="openBatch('zulu-recording.html','ZULU25')">
+            ▶️ View Recording
+        </button>
+    </div>
+
+    <div class="card">
+        <img src="capf_full.png">
+        <h2>CAPF Delta Batch (CAPF 2026)</h2>
+        <p>FREE</p>
+        <button class="btn" onclick="openBatch('capf-full-recording.html','CAPF26')">
+            ▶️ View Recording
+        </button>
+    </div>
+
+    <div class="card">
+        <img src="capf2_full.png">
+        <h2>CAPF Delta Batch – II (CAPF 2026)</h2>
+        <p>FREE</p>
+        <button class="btn" onclick="openBatch('capf2-full-recording.html','CAPF26')">
+            ▶️ View Recording
+        </button>
+    </div>
+
+    <div class="card">
+        <img src="yankee_full.png">
+        <h2>YANKEE Batch</h2>
+        <p>FREE</p>
+        <button class="btn" onclick="openBatch('yankee-recording.html','YANKEE26')">
+            ▶️ View Recording
+        </button>
+    </div>
+
+</div>
+
+<!-- 🔐 ACCESS CODE SCRIPT -->
+<script>
+function openBatch(page, correctCode) {
+    let code = prompt("🔐 Enter Access Code:");
+    if (code === correctCode) {
+        window.location.href = page;
+    } else if (code !== null) {
+        alert("❌ Wrong Access Code");
+    }
+}
+</script>
+
+</body>
+</html>

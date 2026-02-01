@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>📘 English Grammar — Black Edition</title>
+
+  <!-- FONT -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    html,body{height:100%}
+
+    body{
+      font-family:"Poppins",sans-serif;
+      background:radial-gradient(circle at top,#111 0%,#000 60%);
+      color:#eaeaea;
+      min-height:100vh;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      padding:40px 18px;
+      position:relative;
+      overflow-x:hidden;
+    }
+
+    body::before{
+      content:"";
+      position:absolute;
+      top:-120px;
+      left:-120px;
+      width:420px;
+      height:420px;
+      background:radial-gradient(circle,rgba(0,255,255,0.18),transparent 65%);
+      filter:blur(120px);
+      z-index:0;
+      animation:floatGlow 12s ease-in-out infinite alternate;
+    }
+
+    @keyframes floatGlow{
+      0%{transform:translate(0,0)}
+      100%{transform:translate(260px,200px)}
+    }
+
+    h1{
+      z-index:1;
+      font-size:2.6rem;
+      text-align:center;
+      margin-bottom:30px;
+      background:linear-gradient(90deg,#00fff0,#00c6ff,#7cffcb);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+      letter-spacing:1px;
+    }
+
+    .container{
+      width:100%;
+      max-width:920px;
+      display:flex;
+      flex-direction:column;
+      gap:20px;
+      z-index:1;
+    }
+
+    .lecture-box{
+      background:rgba(255,255,255,0.04);
+      border:1px solid rgba(255,255,255,0.08);
+      border-radius:18px;
+      padding:20px 26px;
+      backdrop-filter:blur(12px);
+      box-shadow:0 10px 35px rgba(0,0,0,0.8);
+      transition:.3s;
+      cursor:pointer;
+    }
+
+    .lecture-box:hover{
+      transform:translateY(-8px);
+      border-color:rgba(0,255,255,0.35);
+      box-shadow:0 20px 55px rgba(0,255,255,0.25);
+    }
+
+    .lecture-header{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      font-size:1.15rem;
+      font-weight:600;
+      color:#caffff;
+    }
+
+    .lecture-content{
+      margin-top:14px;
+      display:none;
+      animation:fadeIn .3s ease;
+      color:#d1fafa;
+    }
+
+    .lecture-content.active{display:block}
+
+    @keyframes fadeIn{
+      from{opacity:0;transform:translateY(-6px)}
+      to{opacity:1;transform:translateY(0)}
+    }
+
+    .btn-watch{
+      display:inline-block;
+      margin-top:14px;
+      padding:11px 26px;
+      border-radius:30px;
+      text-decoration:none;
+      font-weight:700;
+      background:linear-gradient(135deg,#00fff0,#00c6ff);
+      color:#001a1a;
+      box-shadow:0 0 30px rgba(0,255,255,0.4);
+      transition:.2s;
+    }
+
+    .btn-watch:hover{
+      transform:scale(1.06);
+      box-shadow:0 0 45px rgba(0,255,255,0.7);
+    }
+
+    .btn-back{
+      margin-top:35px;
+      padding:10px 26px;
+      border-radius:28px;
+      background:linear-gradient(135deg,#222,#000);
+      color:#fff;
+      text-decoration:none;
+      font-weight:700;
+      border:1px solid rgba(255,255,255,0.15);
+      transition:.2s;
+    }
+
+    .btn-back:hover{
+      transform:scale(1.04);
+      border-color:#00fff0;
+    }
+
+    footer{
+      margin-top:40px;
+      opacity:.7;
+      font-size:.9rem;
+      z-index:1;
+    }
+
+    @media(max-width:720px){
+      h1{font-size:2rem}
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>📘 English Grammar</h1>
+
+<div class="container">
+
+<!-- LECTURE 1 -->
+<div class="lecture-box" onclick="toggleLecture('l1','a1')">
+  <div class="lecture-header">
+    <div>1️⃣ Tense (Part 1)</div>
+    <div id="a1">▼</div>
+  </div>
+  <div id="l1" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/play/J3lFdXfP1f_cdCFicFl-Bw2PdTLc1stD1BR_INehJ8w3Tqwp5LCveHsWMH7nuo_teMr9iOMZNvmvj-gZ.2ZvOu9_GYojwOCG9" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- LECTURE 2 -->
+<div class="lecture-box" onclick="toggleLecture('l2','a2')">
+  <div class="lecture-header">
+    <div>2️⃣ Tense Samapt</div>
+    <div id="a2">▼</div>
+  </div>
+  <div id="l2" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/BOyR0i3aXN2aJDghpoY093yyjCvbOvepZgq0a73ztwjnOjh6UuudR_Z3tvhqXwfn.HjxK8UrphgjIe6rH" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- LECTURE 3 -->
+<div class="lecture-box" onclick="toggleLecture('l3','a3')">
+  <div class="lecture-header">
+    <div>3️⃣ Parts of Speech</div>
+    <div id="a3">▼</div>
+  </div>
+  <div id="l3" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/eXkYAqBqUaEyYm8CP44O725lrPvwr49it43cgSgJgiI0YZjD2j7G9lCYmwzjRm-I.6HobQFtJF3Mbulnw" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- LECTURE 4 -->
+<div class="lecture-box" onclick="toggleLecture('l4','a4')">
+  <div class="lecture-header">
+    <div>4️⃣ POS Final</div>
+    <div id="a4">▼</div>
+  </div>
+  <div id="l4" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/play/MLY53sLBXu4ouywCcZndaJ2ujpbsT6GxtcZSDwIGJ2yS9yUUeRI1vjA47Ld3HeZ-p6pU135mXO8Tv0IX.bA7VBAoGJnrGMCFX" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- LECTURE 5 -->
+<div class="lecture-box" onclick="toggleLecture('l5','a5')">
+  <div class="lecture-header">
+    <div>5️⃣ New Pattern POS</div>
+    <div id="a5">▼</div>
+  </div>
+  <div id="l5" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/1rCrDsxnro335BI4CxZdCtdnB2SwEiokEdL3wG2AFr8jDUkf3lA8FQhvqQlSpbIN.Lx9XekHn1OwxAc6R" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- LECTURE 6 -->
+<div class="lecture-box" onclick="toggleLecture('l6','a6')">
+  <div class="lecture-header">
+    <div>6️⃣ Verb Class 1</div>
+    <div id="a6">▼</div>
+  </div>
+  <div id="l6" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/play/4fLbQB96vibkRMVV7vb3dDDO_iy2jPPwcjyLI3KJczeIyUYtG6mgCJxGvNRtyL9QsBGODY05qvKWvyqw.mp8ZRyWg-OCNANjF" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- LECTURE 7 -->
+<div class="lecture-box" onclick="toggleLecture('l7','a7')">
+  <div class="lecture-header">
+    <div>7️⃣ Verb Class 2</div>
+    <div id="a7">▼</div>
+  </div>
+  <div id="l7" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/5Q8eVxxZOwcjHKphlXaK_eU6gAgcmZgKoe2TUUmR7YPLpysqGYY_7FppgojouOk.hAC8HYsp9aBnOnYg?startTime=1762348241000" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- LECTURE 8 -->
+<div class="lecture-box" onclick="toggleLecture('l8','a8')">
+  <div class="lecture-header">
+    <div>8️⃣ Modal Verbs</div>
+    <div id="a8">▼</div>
+  </div>
+  <div id="l8" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/5Q8eVxxZOwcjHKphlXaK_eU6gAgcmZgKoe2TUUmR7YPLpysqGYY_7FppgojouOk.hAC8HYsp9aBnOnYg?startTime=1762351504000" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- LECTURE 9 -->
+<div class="lecture-box" onclick="toggleLecture('l9','a9')">
+  <div class="lecture-header">
+    <div>9️⃣ Gerund + Infinitive + Participle</div>
+    <div id="a9">▼</div>
+  </div>
+  <div id="l9" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/92oTvNLeK3pmGL1m_sjYJaGxzKlhpdl7_jYuqNDVh3yN5ZbQjc-2p2IRywxvjRVB.iNGeNvQg55vq_3EG?startTime=1763385006000" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- LECTURE 10 -->
+<div class="lecture-box" onclick="toggleLecture('l10','a10')">
+  <div class="lecture-header">
+    <div>🔟 Question Tag 1</div>
+    <div id="a10">▼</div>
+  </div>
+  <div id="l10" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/92oTvNLeK3pmGL1m_sjYJaGxzKlhpdl7_jYuqNDVh3yN5ZbQjc-2p2IRywxvjRVB.iNGeNvQg55vq_3EG?startTime=1763389283000" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- LECTURE 11 -->
+<div class="lecture-box" onclick="toggleLecture('l11','a11')">
+  <div class="lecture-header">
+    <div>1️⃣1️⃣ Question Tag 2</div>
+    <div id="a11">▼</div>
+  </div>
+  <div id="l11" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/eXTtCW-1tsr95pq_2ZrhCdLuvX3zgetBwf0zWSBV-XnQpYZowcLxStxauN_SWE6b.KMfkkV9PqWi8cWb2?startTime=1764162534000" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- LECTURE 12 -->
+<div class="lecture-box" onclick="toggleLecture('l12','a12')">
+  <div class="lecture-header">
+    <div>1️⃣2️⃣ S1-S6 Trick + PYQ</div>
+    <div id="a12">▼</div>
+  </div>
+  <div id="l12" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/eXTtCW-1tsr95pq_2ZrhCdLuvX3zgetBwf0zWSBV-XnQpYZowcLxStxauN_SWE6b.KMfkkV9PqWi8cWb2?startTime=1764167953000" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- LECTURE 13 -->
+<div class="lecture-box" onclick="toggleLecture('l13','a13')">
+  <div class="lecture-header">
+    <div>1️⃣3️⃣ Homonyms</div>
+    <div id="a13">▼</div>
+  </div>
+  <div id="l13" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/8I9fGtWjqNerGmSjwe6mqJbsXIOmTLneWWKDxvUr5BjsGWn2oPCV1otqmkZZ1VMB.ahgCwor0plM_9ZrM?startTime=1765378017000" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- LECTURE 14 -->
+<div class="lecture-box" onclick="toggleLecture('l14','a14')">
+  <div class="lecture-header">
+    <div>1️⃣4️⃣ Correlation Sentence S1-S2</div>
+    <div id="a14">▼</div>
+  </div>
+  <div id="l14" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/h0Z_R_NjNxss78Kk-eYrFOYo9OMAi5bJhtVwjP3TWFnf43iJeqLBdAPH5Iz_Li8I.QSx8WX4Z4rbTLnLu" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- LECTURE 15 -->
+<div class="lecture-box" onclick="toggleLecture('l15','a15')">
+  <div class="lecture-header">
+    <div>1️⃣5️⃣ Noun</div>
+    <div id="a15">▼</div>
+  </div>
+  <div id="l15" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/xJB1HI0XNygNuqaXxChHArc0_K-VNm-U8tHWVeJXftQtnhX842mK_CztH5FhOox6.Zi71PKcMY1fDHegQ?startTime=1766759407000" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+</div>
+
+<a href="dashboard.html" class="btn-back">⬅ Back to Dashboard</a>
+
+<footer>✨ Designed by <strong>Aditya Shirke</strong></footer>
+
+<script>
+function toggleLecture(id,arrow){
+  document.querySelectorAll('.lecture-content').forEach(el=>{
+    if(el.id!==id) el.classList.remove('active')
+  })
+  document.querySelectorAll('[id^="a"]').forEach(a=>{
+    if(a.id!==arrow) a.textContent='▼'
+  })
+  const el=document.getElementById(id)
+  const ar=document.getElementById(arrow)
+  const open=el.classList.toggle('active')
+  ar.textContent=open?'▲':'▼'
+}
+</script>
+
+</body>
+</html>

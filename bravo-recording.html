@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Baat Cheet - NDA Maths</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(270deg, #00b4db, #0083b0, #00c6ff, #0072ff);
+      background-size: 600% 600%;
+      animation: gradientBG 12s ease infinite;
+      color: #e9faff;
+      text-align: center;
+      padding: 30px 15px;
+      min-height: 100vh;
+    }
+
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 35px;
+      background: linear-gradient(90deg, #00fff0, #00bcd4, #22ff88, #00ffe0);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 2px 2px 12px rgba(0, 0, 0, 0.4);
+      animation: shine 2s linear infinite alternate;
+    }
+
+    @keyframes shine {
+      0% { background-position: 0% 50%; }
+      100% { background-position: 200% 50%; }
+    }
+
+    .lecture-box {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 18px;
+      backdrop-filter: blur(14px);
+      padding: 22px;
+      max-width: 750px;
+      margin: 0 auto 25px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+      transition: all 0.35s ease;
+      cursor: pointer;
+    }
+
+    .lecture-box:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 45px rgba(0, 255, 200, 0.5);
+      border: 1px solid rgba(0, 255, 200, 0.5);
+    }
+
+    .lecture-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: #a7f5ff;
+      margin-bottom: 8px;
+    }
+
+    .lecture-content {
+      display: none;
+      font-size: 1rem;
+      color: #d9faff;
+      text-align: left;
+      margin-top: 12px;
+      line-height: 1.5;
+      animation: fadeIn 0.5s ease;
+    }
+
+    .lecture-content.active {
+      display: block;
+    }
+
+    .btn-watch {
+      display: inline-block;
+      background: linear-gradient(135deg, #00e5ff, #00ffcc);
+      padding: 12px 26px;
+      border-radius: 35px;
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.05rem;
+      box-shadow: 0 5px 25px rgba(0, 255, 200, 0.5);
+      transition: transform 0.2s ease, box-shadow 0.3s ease;
+      margin-top: 15px;
+    }
+
+    .btn-watch:hover {
+      transform: scale(1.08);
+      box-shadow: 0 8px 40px rgba(0, 255, 255, 0.7);
+    }
+
+    .btn-back {
+      display: inline-block;
+      background: linear-gradient(135deg, #00bcd4, #22ff88);
+      padding: 12px 24px;
+      border-radius: 30px;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1rem;
+      margin-top: 35px;
+      box-shadow: 0 5px 25px rgba(0, 255, 200, 0.4);
+      transition: transform 0.2s ease;
+    }
+
+    .btn-back:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 40px rgba(0, 255, 255, 0.7);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>🎬 NDA Maths Lectures</h1>
+
+  <!-- Lecture 1 -->
+  <div class="lecture-box" onclick="toggleLecture('lecture1')">
+    <div class="lecture-header">
+      <span>1️⃣ Introduction</span>
+      <i id="arrow-lecture1">▼</i>
+    </div>
+    <div id="lecture1" class="lecture-content">
+      <p><strong>Duration:</strong> 45 min</p>
+      <p><strong>Description:</strong> Introduction (Part 1)</p>
+      <a href="https://us06web.zoom.us/rec/share/Tqcx3FDAJ96SFPlw1qw_Zalls0wVELV_EFbYZ9h3704woAmaPRsyi_neOBNVfSaf.wDBi05RedS7QaHmN"
+         target="_blank" class="btn-watch">🎥 Watch Class</a>
+    </div>
+  </div>
+
+  <!-- Lecture 2 -->
+  <div class="lecture-box" onclick="toggleLecture('lecture2')">
+    <div class="lecture-header">
+      <span>2️⃣ Logarithm Class 1</span>
+      <i id="arrow-lecture2">▼</i>
+    </div>
+    <div id="lecture2" class="lecture-content">
+      <p><strong>Duration:</strong> 50 min</p>
+      <p><strong>Description:</strong> Logarithm basics and rules</p>
+      <a href="https://us06web.zoom.us/rec/share/KubG3YhhNBLPCjQwSq8sxPdolx-rU6BGHqlGDPT9WY9X5L2ugK0xBexbhqLBtHfE.kL8_NO9thLgydmqe"
+         target="_blank" class="btn-watch">🎥 Watch Class</a>
+    </div>
+  </div>
+
+  <!-- Lecture 3 -->
+  <div class="lecture-box" onclick="toggleLecture('lecture3')">
+    <div class="lecture-header">
+      <span>3️⃣ Logarithm Class 2</span>
+      <i id="arrow-lecture3">▼</i>
+    </div>
+    <div id="lecture3" class="lecture-content">
+      <p><strong>Duration:</strong> 55 min</p>
+      <p><strong>Description:</strong> Advanced concepts and practice of Logarithm</p>
+      <a href="https://us06web.zoom.us/rec/share/gZmuuZo4L0a9Y6HCbr5hRROY_sQBRAE6ssL_CIv4HPKscD0OZzI3uuUJYcxzy5Ik.d6bTVY6aMHqnSk8B"
+         target="_blank" class="btn-watch">🎥 Watch Class</a>
+    </div>
+  </div>
+
+  <!-- Lecture 4 -->
+  <div class="lecture-box" onclick="toggleLecture('lecture4')">
+    <div class="lecture-header">
+      <span>4️⃣ Equation Class 1</span>
+      <i id="arrow-lecture4">▼</i>
+    </div>
+    <div id="lecture4" class="lecture-content">
+      <p><strong>Duration:</strong> 60 min</p>
+      <p><strong>Description:</strong> Basics of Linear and Quadratic Equations</p>
+      <a href="https://us06web.zoom.us/rec/share/bKMlmnafvL9fYdvkaEVYj7NUmMQOeq_NXzOF1eTRpm8QhQT9L9KYnn6quib60rWW.1SYCPQTYfRpdvBD2"
+         target="_blank" class="btn-watch">🎥 Watch Class</a>
+    </div>
+  </div>
+
+  <!-- Lecture 5 -->
+  <div class="lecture-box" onclick="toggleLecture('lecture5')">
+    <div class="lecture-header">
+      <span>5️⃣ Equation Class 2</span>
+      <i id="arrow-lecture5">▼</i>
+    </div>
+    <div id="lecture5" class="lecture-content">
+      <p><strong>Duration:</strong> 70 min</p>
+      <p><strong>Description:</strong> Practice questions and advanced equation solving</p>
+      <a href="https://us06web.zoom.us/rec/share/0mpWtM_CXheoNusFHz8p9wnIF7lbgFyWlDusKZXNQSSejEFRw5oGEUeZ_K8-mHuQ.AEYq08eBv0_FoiKx"
+         target="_blank" class="btn-watch">🎥 Watch Class</a>
+    </div>
+  </div>
+
+  <!-- Lecture 6 -->
+  <div class="lecture-box" onclick="toggleLecture('lecture6')">
+    <div class="lecture-header">
+      <span>6️⃣ Equation Class 3</span>
+      <i id="arrow-lecture6">▼</i>
+    </div>
+    <div id="lecture6" class="lecture-content">
+      <p><strong>Duration:</strong> 65 min</p>
+      <p><strong>Description:</strong> Complex equation types and mixed problem solving</p>
+      <a href="https://us06web.zoom.us/rec/share/GcTDzhDNot9eKNXI-a1GhTwne7D8xHfLl-tr46s8igsR70E8xIAUUzz7XHtdfB1B.N58IEtYAvjGW5I3-"
+         target="_blank" class="btn-watch">🎥 Watch Class</a>
+    </div>
+  </div>
+
+  <!-- Lecture 7 -->
+  <div class="lecture-box" onclick="toggleLecture('lecture7')">
+    <div class="lecture-header">
+      <span>7️⃣ Equation Last Class + Binary 1st Class</span>
+      <i id="arrow-lecture7">▼</i>
+    </div>
+    <div id="lecture7" class="lecture-content">
+      <p><strong>Duration:</strong> 75 min</p>
+      <p><strong>Description:</strong> Final Equation concepts and introduction to Binary System</p>
+      <a href="https://us06web.zoom.us/rec/share/zLCnbO_BtJ6A7cHYDpUuVe2B7El0Zzs237Mhco8nL4W7uGpSDZjjXkuQV1kBckCQ.VY48rcbWNAoa-Swk"
+         target="_blank" class="btn-watch">🎥 Watch Class</a>
+    </div>
+  </div>
+
+  <!-- Lecture 8 -->
+  <div class="lecture-box" onclick="toggleLecture('lecture8')">
+    <div class="lecture-header">
+      <span>8️⃣ Binary 2nd Class</span>
+      <i id="arrow-lecture8">▼</i>
+    </div>
+    <div id="lecture8" class="lecture-content">
+      <p><strong>Duration:</strong> 70 min</p>
+      <p><strong>Description:</strong> Binary System advanced practice and conversions.</p>
+      <a href="https://us06web.zoom.us/rec/share/eE2V3G6Gff6LO_mxbvHSZf-CXpjp7gy7MHvsjz9rjeytefD5lLnWkjEboJPTwf_6.eYzk7GfFz4Gaffsy"
+         target="_blank" class="btn-watch">🎥 Watch Class</a>
+    </div>
+  </div>
+
+  <!-- Lecture 9 (NEW) -->
+  <div class="lecture-box" onclick="toggleLecture('lecture9')">
+    <div class="lecture-header">
+      <span>9️⃣ Set Relation - Class 1</span>
+      <i id="arrow-lecture9">▼</i>
+    </div>
+    <div id="lecture9" class="lecture-content">
+      <p><strong>Duration:</strong> 60 min</p>
+      <p><strong>Description:</strong> Introduction to Sets, Relations and examples.</p>
+      <a href="https://us06web.zoom.us/rec/share/34745j1C3xzhFG9HrK3eCNSUnODiBf9MpQCaQB5lEgcicuNJGBb0Ct-qu88aYswB.Yrz-LSSbvknhufux"
+         target="_blank" class="btn-watch">🎥 Watch Class</a>
+    </div>
+  </div>
+
+  <!-- Lecture 10 -->
+<div class="lecture-box" onclick="toggleLecture('lecture10')">
+  <div class="lecture-header">
+    <span>🔟 Set Relation - Class 2</span>
+    <i id="arrow-lecture10">▼</i>
+  </div>
+  <div id="lecture10" class="lecture-content">
+    <p><strong>Duration:</strong> 60 min</p>
+    <p><strong>Description:</strong> Set relation continuation with more examples.</p>
+    <a href="https://us06web.zoom.us/rec/share/ZUWRK0j4TXXtjwQdDmeRF-Zsq7IsEVZNhg9DBY9-CXNDtBlXyQkuhL55AmGhTeSc.1eEkZbDOTSeQfbon"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 11 -->
+<div class="lecture-box" onclick="toggleLecture('lecture11')">
+  <div class="lecture-header">
+    <span>1️⃣1️⃣ Set Relation - Class 3</span>
+    <i id="arrow-lecture11">▼</i>
+  </div>
+  <div id="lecture11" class="lecture-content">
+    <p><strong>Duration:</strong> 60 min</p>
+    <p><strong>Description:</strong> Final Set Relation concepts and problem solving.</p>
+    <a href="https://us06web.zoom.us/rec/share/ay5WLCVKFT6J9lISwKEL-KF75cpvcLighNx64eKGJzbkpCWNGnQZfrAd2cyC6G-8.NbnU3sDRqoI2U4EZ"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 12 -->
+<div class="lecture-box" onclick="toggleLecture('lecture12')">
+  <div class="lecture-header">
+    <span>1️⃣2️⃣ Complex Number - Class 1</span>
+    <i id="arrow-lecture12">▼</i>
+  </div>
+  <div id="lecture12" class="lecture-content">
+    <p><strong>Duration:</strong> 65 min</p>
+    <p><strong>Description:</strong> Introduction to Complex Numbers.</p>
+    <a href="https://us06web.zoom.us/rec/share/T5g3sHC0z0l5yw_UkCXO4QD9iZ4uKerhtizdoCOFmhN-ymEj4PpgT5FeKMXFs8aT.6fNWv8axRXwbsIlK"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 13 -->
+<div class="lecture-box" onclick="toggleLecture('lecture13')">
+  <div class="lecture-header">
+    <span>1️⃣3️⃣ Complex Number - Class 2</span>
+    <i id="arrow-lecture13">▼</i>
+  </div>
+  <div id="lecture13" class="lecture-content">
+    <p><strong>Duration:</strong> 70 min</p>
+    <p><strong>Description:</strong> Complex numbers operations and practice.</p>
+    <a href="https://us06web.zoom.us/rec/share/0tF_NO6B17NPfhXw7TPmvCCL1wH5b3RJrpHksm6rjHP4PoVTNLjyo5uu_KIteAHn.ZK-1lvFby5Ictm5a"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 14 -->
+<div class="lecture-box" onclick="toggleLecture('lecture14')">
+  <div class="lecture-header">
+    <span>1️⃣4️⃣ Complex Number - Class 3</span>
+    <i id="arrow-lecture14">▼</i>
+  </div>
+  <div id="lecture14" class="lecture-content">
+    <p><strong>Duration:</strong> 65 min</p>
+    <p><strong>Description:</strong> Advanced concepts of Complex Numbers.</p>
+    <a href="https://us06web.zoom.us/rec/share/mWxXOqY3Cx0ETTCV0vcEK7JI20dZbhjIELtz0ZpxGDdRvATXmP8AQGzliIFJplAm.1KUHkWhmXfSLjI5P"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 15 -->
+<div class="lecture-box" onclick="toggleLecture('lecture15')">
+  <div class="lecture-header">
+    <span>1️⃣5️⃣ Complex Number - Last Class</span>
+    <i id="arrow-lecture15">▼</i>
+  </div>
+  <div id="lecture15" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> Final concepts and full chapter revision.</p>
+    <a href="https://us06web.zoom.us/rec/share/BRdpXk7SpSEPVghAfGAHT84XOjZjT7JonDs3IeCziC9GnU3qEFNv02xMvYbvSxvQ.C6wV0AlJ5OEgVngd"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 16 -->
+<div class="lecture-box" onclick="toggleLecture('lecture16')">
+  <div class="lecture-header">
+    <span>1️⃣6️⃣ Permutation & Combination - Class 1</span>
+    <i id="arrow-lecture16">▼</i>
+  </div>
+  <div id="lecture16" class="lecture-content">
+    <p><strong>Duration:</strong> 70 min</p>
+    <p><strong>Description:</strong> Introduction to Permutation & Combination — basic concepts and examples.</p>
+    <a href="https://us06web.zoom.us/rec/share/7fmTJW0eooeVdFiqNOsw-8mcxKjmp-sAX5I5zPlWGytNgAyzWIjN42XM4NMUsqly.hWp987R58S7OVJH6"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 16 -->
+<div class="lecture-box" onclick="toggleLecture('lecture16')">
+  <div class="lecture-header">
+    <span>1️⃣6️⃣ Permutation & Combination - Class 1</span>
+    <i id="arrow-lecture16">▼</i>
+  </div>
+  <div id="lecture16" class="lecture-content">
+    <p><strong>Duration:</strong> 70 min</p>
+    <p><strong>Description:</strong> Introduction to Permutation & Combination — basic concepts and examples.</p>
+    <a href="https://us06web.zoom.us/rec/share/7fmTJW0eooeVdFiqNOsw-8mcxKjmp-sAX5I5zPlWGytNgAyzWIjN42XM4NMUsqly.hWp987R58S7OVJH6"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 17 -->
+<div class="lecture-box" onclick="toggleLecture('lecture17')">
+  <div class="lecture-header">
+    <span>1️⃣7️⃣ Permutation & Combination - Class 2</span>
+    <i id="arrow-lecture17">▼</i>
+  </div>
+  <div id="lecture17" class="lecture-content">
+    <p><strong>Duration:</strong> 70 min</p>
+    <p><strong>Description:</strong> Continuation of Permutation & Combination — advanced examples and practice.</p>
+    <a href="https://us06web.zoom.us/rec/share/1LbF02d8iXwU3pqA-zmCpzbkpHcAJCyBnjnMCy8Yol8WCpxoBug_znTDcqlEKt8n.0oaT8MnXjojfOmRh"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 18 -->
+<div class="lecture-box" onclick="toggleLecture('lecture18')">
+  <div class="lecture-header">
+    <span>1️⃣8️⃣ Permutation & Combination - Class 3</span>
+    <i id="arrow-lecture18">▼</i>
+  </div>
+  <div id="lecture18" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> Final session on Permutation & Combination with advanced questions and revision.</p>
+    <a href="https://us06web.zoom.us/rec/share/2EqJwzJ_GdqDVUYFAwg4Mi3iLo5SyrqjvtDpAIZHFcT8ubUgQ9vSo8NQqHBHLa2q.g08NAJesJIrKB74M"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 19 -->
+<div class="lecture-box" onclick="toggleLecture('lecture19')">
+  <div class="lecture-header">
+    <span>1️⃣9️⃣ Permutation & Combination - Class 4</span>
+    <i id="arrow-lecture19">▼</i>
+  </div>
+  <div id="lecture19" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> Continuation of Permutation & Combination topics with practice and advanced examples.</p>
+    <a href="https://us06web.zoom.us/rec/share/pY482PB3iiLNWc43V4Wdp13Ottn21rDgmxE7r3LoCqLr_ro48iB9uojXfHU9sC9C.osrlhSrjgQ_iMI2A"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 20 -->
+<div class="lecture-box" onclick="toggleLecture('lecture20')">
+  <div class="lecture-header">
+    <span>2️⃣0️⃣ Binomial Theorem - Class 1</span>
+    <i id="arrow-lecture20">▼</i>
+  </div>
+  <div id="lecture20" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> Introduction to Binomial Theorem — Class 1 with basic concepts and examples.</p>
+    <a href="https://us06web.zoom.us/rec/share/287gUHsARKq494FmqRiUjtG0x0_x4I2NBxOHIvqIivKynS-t0iLsMyCa3G_gWQAg.wI64NL-wlHQ3Ri0i"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 21 -->
+<div class="lecture-box" onclick="toggleLecture('lecture21')">
+  <div class="lecture-header">
+    <span>2️⃣1️⃣ Binomial Theorem - Class 2</span>
+    <i id="arrow-lecture21">▼</i>
+  </div>
+  <div id="lecture21" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> Continuation of Binomial Theorem — Class 2 with advanced examples and problem-solving.</p>
+    <a href="https://us06web.zoom.us/rec/share/GZVFu4zEc5igKx6EAdmQpm-_r2jTCW9Tk8i34LNkW_EQQXIvVomOyTbBAcBIkW7R.QYtf83CcZ5LCJsYw"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 22 -->
+<div class="lecture-box" onclick="toggleLecture('lecture22')">
+  <div class="lecture-header">
+    <span>2️⃣2️⃣ Binomial Theorem - Class 3</span>
+    <i id="arrow-lecture22">▼</i>
+  </div>
+  <div id="lecture22" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> Final class on Binomial Theorem — Class 3, covering advanced problems and final practice session.</p>
+    <a href="https://us06web.zoom.us/rec/share/N_c2BDsHY76zOXhMoQyIDBFPbtIW5RcrMMC4VzEfh0tWFsbga1WYaXrLj9f-nMAQ.rCjmfr7jm7efP4io"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 23 -->
+<div class="lecture-box" onclick="toggleLecture('lecture23')">
+  <div class="lecture-header">
+    <span>2️⃣3️⃣ Sequence & Series - Class 1</span>
+    <i id="arrow-lecture23">▼</i>
+  </div>
+  <div id="lecture23" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> Introduction to Sequence & Series — Class 1, covering basic formulas and examples.</p>
+    <a href="https://us06web.zoom.us/rec/share/1RmEHXWminkhXaSe-EDRvxNd5DzN8mG7rGFibqbLrpG1lQM0OdjrtBZ0wYgKb82Z.yl5JOMYhkeY0R1Xf"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 24 -->
+<div class="lecture-box" onclick="toggleLecture('lecture24')">
+  <div class="lecture-header">
+    <span>2️⃣4️⃣ Sequence & Series - Class 2</span>
+    <i id="arrow-lecture24">▼</i>
+  </div>
+  <div id="lecture24" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> Continuation of Sequence & Series — Class 2, covering advanced problems and practice questions.</p>
+    <a href="https://us06web.zoom.us/rec/share/1kOnIoAFx-GS0jujljeus7MiRhQJIVz-JxiYLfXzn0u7KO7VQSAERSF5B8Jbzvoa.AOvBwvvpeIFvvfUO"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 25 -->
+<div class="lecture-box" onclick="toggleLecture('lecture25')">
+  <div class="lecture-header">
+    <span>2️⃣5️⃣ Sequence & Series - Class 3</span>
+    <i id="arrow-lecture25">▼</i>
+  </div>
+  <div id="lecture25" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> Continuation of Sequence & Series — Class 3, with detailed examples and practice questions.</p>
+    <a href="https://us06web.zoom.us/rec/share/CHMBTV-vyyMMKlzKafxW0d-ubPmFtICikDDybeGRv3tHDtWcJJyxyjlLCYU0HA.fglGzy2ycByuTAan"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 26 -->
+<div class="lecture-box" onclick="toggleLecture('lecture26')">
+  <div class="lecture-header">
+    <span>2️⃣6️⃣ Trigonometry — Class 1</span>
+    <i id="arrow-lecture26">▼</i>
+  </div>
+  <div id="lecture26" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> Introduction to Trigonometry — Class 1, basic concepts and problem solving.</p>
+    <a href="https://us06web.zoom.us/rec/share/-jly2Fdk_B2S1K1oEipQgWieeiIRXSRA1dMgQuK7jANacHegypp9mfukLwDFrWWN.VoJm5XKCism8vzu4"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 27 -->
+<div class="lecture-box" onclick="toggleLecture('lecture27')">
+  <div class="lecture-header">
+    <span>2️⃣7️⃣ Trigonometry — Class 2</span>
+    <i id="arrow-lecture27">▼</i>
+  </div>
+  <div id="lecture27" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> Continuation of Trigonometry — Class 2 with advanced examples and problem solving.</p>
+    <a href="https://us06web.zoom.us/rec/share/PGb-AdH7KmhMAvDqS_tb-IXqkn-tP6GsLFE3LfOxZvkJtcT61IO0zsHXsq4wLD8m.kpxxAY-hY7kTTcGQ"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 28 -->
+<div class="lecture-box" onclick="toggleLecture('lecture28')">
+  <div class="lecture-header">
+    <span>2️⃣8️⃣ Trigonometry — Class 3</span>
+    <i id="arrow-lecture28">▼</i>
+  </div>
+  <div id="lecture28" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> Continuation of Trigonometry — Class 3 with problem-solving and advanced exercises.</p>
+    <a href="https://us06web.zoom.us/rec/share/YOUR_ZOOM_LINK_HERE"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 29 -->
+<div class="lecture-box" onclick="toggleLecture('lecture29')">
+  <div class="lecture-header">
+    <span>2️⃣9️⃣ Trigonometry — Class 4</span>
+    <i id="arrow-lecture29">▼</i>
+  </div>
+  <div id="lecture29" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> Trigonometry — Class 4 covering advanced exercises and problem-solving.</p>
+    <a href="https://us06web.zoom.us/rec/share/47KoPPjk2tuQgrOvU_XD9fjNuqjoBBnYjD8sy5kgXcORCDoW5ITmC_OACEWj8Y5j.m9FL3LgzbCCN1AAK"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 30 -->
+<div class="lecture-box" onclick="toggleLecture('lecture30')">
+  <div class="lecture-header">
+    <span>3️⃣0️⃣ Trigonometry — Class 5</span>
+    <i id="arrow-lecture30">▼</i>
+  </div>
+  <div id="lecture30" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> Trigonometry — Class 5 covering advanced exercises and problem-solving continuation.</p>
+    <a href="https://us06web.zoom.us/rec/share/NVPLZUYbX3_lltG0OFQB76-l9nYyS80JG4V3w1rZ2tJeospY8d82kQg0B8hkYGQr.CUHKApYpP0Qzd2dt"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 31 -->
+<div class="lecture-box" onclick="toggleLecture('lecture31')">
+  <div class="lecture-header">
+    <span>3️⃣1️⃣ Trigonometry — Class 6</span>
+    <i id="arrow-lecture31">▼</i>
+  </div>
+  <div id="lecture31" class="lecture-content">
+    <p><strong>Duration:</strong> 80 min</p>
+    <p><strong>Description:</strong> Trigonometry — Class 6 covering identities, applications, and advanced problem-solving.</p>
+    <a href="https://us06web.zoom.us/rec/share/xQ8mLMt0cUf6-gu7fMUptEifcvuHfnjZ6MChEuhbX0ry285UdzcF8yKQ8PqMKTTD.vQt7e2jW8hB-jz-M"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 32 -->
+<div class="lecture-box" onclick="toggleLecture('lecture32')">
+  <div class="lecture-header">
+    <span>3️⃣2️⃣ Trigonometry — Class 7</span>
+    <i id="arrow-lecture32">▼</i>
+  </div>
+  <div id="lecture32" class="lecture-content">
+    <p><strong>Duration:</strong> 80 min</p>
+    <p><strong>Description:</strong> Trigonometry — Class 7 with higher-level applications and problem-solving.</p>
+    <a href="https://us06web.zoom.us/rec/share/lTy-qjGOGw4giFamweHVRlb7pWXr5Ral5NL93UytAnIEsMP5IxN4N11e9ACsT76V.AQXo9QFo8OSl7oKf"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 33 -->
+<div class="lecture-box" onclick="toggleLecture('lecture33')">
+  <div class="lecture-header">
+    <span>3️⃣3️⃣ Trigonometry — Class 8</span>
+    <i id="arrow-lecture33">▼</i>
+  </div>
+  <div id="lecture33" class="lecture-content">
+    <p><strong>Duration:</strong> 80 min</p>
+    <p><strong>Description:</strong> Trigonometry — Class 8 covering advanced concepts and exam-oriented problems.</p>
+    <a href="https://us06web.zoom.us/rec/share/jchXSQ8JqyMXZldrkzpJfG91e0DgblADHZOGvpQ4vXEU7P6BcL-Db9T5mmQpkpQP.K3Gk9duELxa1F1ZT"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 34 -->
+<div class="lecture-box" onclick="toggleLecture('lecture34')">
+  <div class="lecture-header">
+    <span>3️⃣4️⃣ Properties of Triangle — Class 1</span>
+    <i id="arrow-lecture34">▼</i>
+  </div>
+  <div id="lecture34" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> Properties of Triangle — Class 1 covering fundamentals and key theorems.</p>
+    <a href="https://us06web.zoom.us/rec/share/wMSXzkHlfW2v0_C1o4dRlPcWNZAKyICAibLZ5fSaieBY_blyziubkQogOrrfYFp9.A7eAOh3Lo1Am-p4g"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 35 -->
+<div class="lecture-box" onclick="toggleLecture('lecture35')">
+  <div class="lecture-header">
+    <span>3️⃣5️⃣ Properties of Triangle — Class 2</span>
+    <i id="arrow-lecture35">▼</i>
+  </div>
+  <div id="lecture35" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> Properties of Triangle — Class 2 with advanced proofs and problem-solving.</p>
+    <a href="https://us06web.zoom.us/rec/share/ruI6h2Pxnz41ihPigk3XHZhOPs8WIQbLx7IQmFJTW2O-kkDvBrGzkKlOSeMDMSe5.Z3G0vGH6tN1BplUD"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 36 -->
+<div class="lecture-box" onclick="toggleLecture('lecture36')">
+  <div class="lecture-header">
+    <span>3️⃣6️⃣ Height & Distance — Class 1</span>
+    <i id="arrow-lecture36">▼</i>
+  </div>
+  <div id="lecture36" class="lecture-content">
+    <p><strong>Duration:</strong> 70 min</p>
+    <p><strong>Description:</strong> Height and Distance — Class 1 introducing concepts and basic problems.</p>
+    <a href="https://us06web.zoom.us/rec/share/Bpx2-HOib52ZtSN033BBJt3mhK6JofzImgLSx3V90fC0Wnot0tSqhnNngX_qpxXN.x1mbKYi0QhxWJiSw"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 37 -->
+<div class="lecture-box" onclick="toggleLecture('lecture37')">
+  <div class="lecture-header">
+    <span>3️⃣7️⃣ Height & Distance — Class 2</span>
+    <i id="arrow-lecture37">▼</i>
+  </div>
+  <div id="lecture37" class="lecture-content">
+    <p><strong>Duration:</strong> 70 min</p>
+    <p><strong>Description:</strong> Height and Distance — Class 2 with advanced applications and numericals.</p>
+    <a href="https://us06web.zoom.us/rec/share/Vev3p3YF9lqXqKUR-_4J8VYCFzn5jb5FPh5eZoXV0ifCNBnQrxaDkDck-b1N7ttx.BHBr4kwvpsSy-o19"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 38 -->
+<div class="lecture-box" onclick="toggleLecture('lecture38')">
+  <div class="lecture-header">
+    <span>3️⃣8️⃣ Inverse Trigonometry — Class 1</span>
+    <i id="arrow-lecture38">▼</i>
+  </div>
+  <div id="lecture38" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> Inverse Trigonometry — Class 1 covering definitions and basic properties.</p>
+    <a href="https://us06web.zoom.us/rec/share/ChXOXbCvy3CUHE72vZskF0dxbLxjDL4HD3iPOmn9Q_kkBSHOB6qqcr4PqoudrEin.vKietcW6kGwrE0Td"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 39 -->
+<div class="lecture-box" onclick="toggleLecture('lecture39')">
+  <div class="lecture-header">
+    <span>3️⃣9️⃣ Inverse Trigonometry — Class 2</span>
+    <i id="arrow-lecture39">▼</i>
+  </div>
+  <div id="lecture39" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> Inverse Trigonometry — Class 2 with problem-solving and exam-level questions.</p>
+    <a href="https://us06web.zoom.us/rec/share/jyc5k9tfqgGxAIFVjAUfRX3NQitICWQ5KbgUfrJ-ifxIH8zdF7WO1fVpMt1kcmtc.euX_CxzeRyCHHPMr"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 40 -->
+<div class="lecture-box" onclick="toggleLecture('lecture40')">
+  <div class="lecture-header">
+    <span>4️⃣0️⃣ 2D Geometry — Class 1</span>
+    <i id="arrow-lecture40">▼</i>
+  </div>
+  <div id="lecture40" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> 2D Geometry — Class 1 covering basic concepts, figures, and fundamentals.</p>
+    <a href="https://us06web.zoom.us/rec/share/2CZhQbhg37tssG94Pzqdf7z75yESr5SokmLoQuwNL97O1IOIeMHkm5L_Bz9aBw-u.pBuCqf_7jc-UP0FH"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 41 -->
+<div class="lecture-box" onclick="toggleLecture('lecture41')">
+  <div class="lecture-header">
+    <span>4️⃣1️⃣ 2D Geometry — Class 2</span>
+    <i id="arrow-lecture41">▼</i>
+  </div>
+  <div id="lecture41" class="lecture-content">
+    <p><strong>Duration:</strong> 75 min</p>
+    <p><strong>Description:</strong> 2D Geometry — Class 2 with properties, theorems, and solved examples.</p>
+    <a href="https://us06web.zoom.us/rec/share/sPZiGbUFjYl-3Ein2iHpAn9lRw1dvzu14ltyVB-JVfxGRM3TD2Ft75_PferPg00.CB6dGx6GNvodaEFt"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 42 -->
+<div class="lecture-box" onclick="toggleLecture('lecture42')">
+  <div class="lecture-header">
+    <span>4️⃣2️⃣ 2D Geometry — Class 3</span>
+    <i id="arrow-lecture42">▼</i>
+  </div>
+  <div id="lecture42" class="lecture-content">
+    <p><strong>Duration:</strong> 80 min</p>
+    <p><strong>Description:</strong> 2D Geometry — Class 3 covering advanced concepts and problem-solving.</p>
+    <a href="https://us06web.zoom.us/rec/share/_ihKU1nImWlDg-BBwRBqmPmjhQ9NyfNCeptpsPMiFdisCI8sO28CY1arc0iXozKz.wnEBnwGRrf4GYWya"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 43 -->
+<div class="lecture-box" onclick="toggleLecture('lecture43')">
+  <div class="lecture-header">
+    <span>4️⃣3️⃣ 2D Geometry — Class 4</span>
+    <i id="arrow-lecture43">▼</i>
+  </div>
+  <div id="lecture43" class="lecture-content">
+    <p><strong>Duration:</strong> 80 min</p>
+    <p><strong>Description:</strong> 2D Geometry — Class 4 with exam-oriented problems and applications.</p>
+    <a href="https://us06web.zoom.us/rec/share/vHrGE_EiajC1noxflbjxkWMI5RLaNsuXvRtNwGcWSCUn6qFPHwkM2a-FNCQi4HA.Wdx85aP3uewmzU_1"
+       target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 44 -->
+<div class="lecture-box" onclick="toggleLecture('lecture44','arrow44')">
+  <div class="lecture-header">
+    <span>44️⃣ 2D GEOMETRY CLASS 5</span>
+    <i id="arrow44">▼</i>
+  </div>
+  <div id="lecture44" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/vHrGE_EiajC1noxflbjxkWMI5RLaNsuXvRtNwGcWSCUn6qFPHwkM2a-FNCQi4HA.Wdx85aP3uewmzU_1" target="_blank" class="btn-watch">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- Lecture 45 -->
+<div class="lecture-box" onclick="toggleLecture('lecture45','arrow45')">
+  <div class="lecture-header">
+    <span>45️⃣ 2D GEOMETRY CLASS 6</span>
+    <i id="arrow45">▼</i>
+  </div>
+  <div id="lecture45" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/s3Q2jDxTHaVMrtAljSe18K3eWxCb6duaDs3BzTQ_oBnLApJX5j2TSnMkllu_W6QM.PDI6jVmVKYQqQ-RR" target="_blank" class="btn-watch">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- Lecture 46 -->
+<div class="lecture-box" onclick="toggleLecture('lecture46','arrow46')">
+  <div class="lecture-header">
+    <span>46️⃣ 2D GEOMETRY CLASS 7</span>
+    <i id="arrow46">▼</i>
+  </div>
+  <div id="lecture46" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/B5B0tz4lSKRtDcaTc7Bt8voWfhaGDLgEphAZdrZXOAFBtarsiPLuloDKn4TQNFb9.woVwfQ-Wjmbq97eH" target="_blank" class="btn-watch">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+<!-- Lecture 47 -->
+<div class="lecture-box" onclick="toggleLecture('lecture47','arrow47')">
+  <div class="lecture-header">
+    <span>47️⃣ 2D GEOMETRY CLASS 8</span>
+    <i id="arrow47">▼</i>
+  </div>
+  <div id="lecture47" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/GHzZ3Hihn_yCn4eFCTGo8ucOfxL7i9oQ4yxZJCMrrKnU-U_c0k-Q4sTWtRyfLpyP.AFydhhhoTT-uOCEt" target="_blank" class="btn-watch">
+      🎥 Watch Class
+    </a>
+  </div>
+</div>
+
+  <a href="dashboard.html" class="btn-back">⬅ Back to Dashboard</a>
+
+  <script>
+    function toggleLecture(id) {
+      const content = document.getElementById(id);
+      const arrow = document.getElementById(`arrow-${id}`);
+      content.classList.toggle('active');
+      arrow.textContent = content.classList.contains('active') ? '▲' : '▼';
+    }
+  </script>
+
+</body>
+</html>

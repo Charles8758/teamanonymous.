@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Baat Cheet - English Lectures</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:radial-gradient(circle at 20% 20%,#0f2027,#203a43,#2c5364);
+  min-height:100vh;
+  padding:40px 20px;
+  color:#fff;
+  overflow-x:hidden;
+}
+
+h1{
+  font-size:3rem;
+  text-align:center;
+  margin-bottom:40px;
+  background:linear-gradient(90deg,#00e5ff,#22ff88,#ffde00,#ff007a);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+/* ✅ ONE FIXED CONTAINER */
+.lecture-container{
+  max-width:900px;
+  width:100%;
+  margin:0 auto;
+  display:flex;
+  flex-direction:column;
+  gap:25px;
+}
+
+/* ✅ ALL BOXES SAME WIDTH */
+.lecture-box{
+  width:100%;
+  background:rgba(255,255,255,0.08);
+  border-radius:20px;
+  padding:22px 26px;
+  cursor:pointer;
+  backdrop-filter:blur(12px);
+  transition:0.35s;
+}
+
+.lecture-box:hover{
+  transform:translateY(-6px);
+  box-shadow:0 12px 30px rgba(0,229,255,.35);
+}
+
+.lecture-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  font-size:1.25rem;
+  font-weight:600;
+  color:#00eaff;
+}
+
+.lecture-header i{
+  transition:0.3s;
+}
+
+.lecture-box.active .lecture-header i{
+  transform:rotate(180deg);
+}
+
+.lecture-content{
+  display:none;
+  margin-top:14px;
+  color:#dbeafe;
+}
+
+.lecture-content.active{
+  display:block;
+}
+
+.btn-watch{
+  display:inline-block;
+  margin-top:14px;
+  padding:10px 26px;
+  border-radius:30px;
+  background:linear-gradient(135deg,#00eaff,#22ff88);
+  color:#000;
+  font-weight:600;
+  text-decoration:none;
+}
+
+.btn-watch:hover{
+  transform:scale(1.05);
+}
+
+.btn-back{
+  display:inline-block;
+  margin:50px auto 0;
+  padding:12px 30px;
+  border-radius:30px;
+  background:linear-gradient(135deg,#ff007a,#ffde00);
+  color:#fff;
+  font-weight:600;
+  text-decoration:none;
+}
+
+footer{
+  margin-top:50px;
+  opacity:.6;
+  text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🎬 English Lectures</h1>
+
+<div class="lecture-container">
+<!-- Lecture 1 -->
+<div class="lecture-box" onclick="toggleLecture('lec1', this)">
+  <div class="lecture-header"><span>1️⃣ 100 Idioms and Phrases</span><i id="arrow-lec1">▼</i></div>
+  <div id="lec1" class="lecture-content">
+    <p><strong>Duration:</strong> 45 min</p>
+    <a href="https://us06web.zoom.us/rec/share/Mx5paNHKGTGi-YS6ujOwFAd0orLnoaYFolGcGPmrlrSnEwdnNhcH5s41-_9ObKFN.nEWl6HQheSGWnS50" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 2 -->
+<div class="lecture-box" onclick="toggleLecture('lec2', this)">
+  <div class="lecture-header"><span>2️⃣ Idioms & Phrases – Class 2</span><i id="arrow-lec2">▼</i></div>
+  <div id="lec2" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/BOlwGIWcQqmHC9WoM8FvgJ8FSBMJ_fex_VeEPM3Mp-4_M7eaJIvhcq0Xv38CUlpQ.XY2MovxWdfF-1i5B" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 3 -->
+<div class="lecture-box" onclick="toggleLecture('lec3', this)">
+  <div class="lecture-header"><span>3️⃣ Grammar Rules (Part 1)</span><i id="arrow-lec3">▼</i></div>
+  <div id="lec3" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/-9gYy76fY6gtwqDXXpGMFlyxYPk1dB9SEXiz9ayWaVqMD9NKgjZ-B4aga-PW3e20.N__cryJ8afKnQkhG" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 4 -->
+<div class="lecture-box" onclick="toggleLecture('lec4', this)">
+  <div class="lecture-header"><span>4️⃣ Grammar Rules (Part 2)</span><i id="arrow-lec4">▼</i></div>
+  <div id="lec4" class="lecture-content">
+    <a href="#" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 5 -->
+<div class="lecture-box" onclick="toggleLecture('lec5', this)">
+  <div class="lecture-header"><span>5️⃣ Error Detection</span><i id="arrow-lec5">▼</i></div>
+  <div id="lec5" class="lecture-content">
+    <a href="#" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 6 -->
+<div class="lecture-box" onclick="toggleLecture('lec6', this)">
+  <div class="lecture-header"><span>6️⃣ Fill in the Blanks</span><i id="arrow-lec6">▼</i></div>
+  <div id="lec6" class="lecture-content">
+    <a href="#" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 7 -->
+<div class="lecture-box" onclick="toggleLecture('lec7', this)">
+  <div class="lecture-header"><span>7️⃣ Sentence Improvement</span><i id="arrow-lec7">▼</i></div>
+  <div id="lec7" class="lecture-content">
+    <a href="#" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 8 -->
+<div class="lecture-box" onclick="toggleLecture('lec8', this)">
+  <div class="lecture-header"><span>8️⃣ Ranking — Doubt Class</span><i id="arrow-lec8">▼</i></div>
+  <div id="lec8" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/zCUET6f6m4kQJ8-iFVCprNdg7lEkmvsrDnfaV3axsD-2wpY6CDiA49e7AOyPn1Yk.30P2DU56jlAByKZc" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 9 -->
+<div class="lecture-box" onclick="toggleLecture('lec9', this)">
+  <div class="lecture-header"><span>9️⃣ Dice</span><i id="arrow-lec9">▼</i></div>
+  <div id="lec9" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/SdbvS6FBT8uZbCBH_GHWzJYQrxPxLSlo0LVjwfvszL4JWPoo664xjiKTLBEJVNJI.QkU5giSghPV4xD_v" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 10 -->
+<div class="lecture-box" onclick="toggleLecture('lec10', this)">
+  <div class="lecture-header"><span>🔟 Venn Diagram</span><i id="arrow-lec10">▼</i></div>
+  <div id="lec10" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/XdXUxK8a-VykxexsuaTCWmiJ67EAKsRSK1xGkUAyVD3LPgwgpRxz6iuwYABURoqd.N3NgpGq0UDdF1G7z" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 11 -->
+<div class="lecture-box" onclick="toggleLecture('lec11', this)">
+  <div class="lecture-header"><span>1️⃣1️⃣ Venn Diagram + Syllogism</span><i id="arrow-lec11">▼</i></div>
+  <div id="lec11" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/zCUET6f6m4kQJ8-iFVCprNdg7lEkmvsrDnfaV3axsD-2wpY6CDiA49e7AOyPn1Yk.30P2DU56jlAByKZc" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 12 -->
+<div class="lecture-box" onclick="toggleLecture('lec12', this)">
+  <div class="lecture-header"><span>1️⃣2️⃣ Practice Questions</span><i id="arrow-lec12">▼</i></div>
+  <div id="lec12" class="lecture-content">
+    <a href="#" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 13 -->
+<div class="lecture-box" onclick="toggleLecture('lec13', this)">
+  <div class="lecture-header"><span>1️⃣3️⃣ Homonyms</span><i id="arrow-lec13">▼</i></div>
+  <div id="lec13" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/8I9fGtWjqNerGmSjwe6mqJbsXIOmTLneWWKDxvUr5BjsGWn2oPCV1otqmkZZ1VMB.ahgCwor0plM_9ZrM" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 14 -->
+<div class="lecture-box" onclick="toggleLecture('lec14', this)">
+  <div class="lecture-header"><span>1️⃣4️⃣ One Word Substitution – Class 2</span><i id="arrow-lec14">▼</i></div>
+  <div id="lec14" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/HRItieNzQOSFHX87etp-b7k1T50kFnFzItq4euKaSQ3WmG_J4n2J5jGrazgP7NQ.kq9eaF1-LamfLCo6" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 15 -->
+<div class="lecture-box" onclick="toggleLecture('lec15', this)">
+  <div class="lecture-header"><span>1️⃣5️⃣ Practice Set – 1</span><i id="arrow-lec15">▼</i></div>
+  <div id="lec15" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/qW-CTRfHbChzRPCkCrnjDWopINLbzZWBcs92tQRmAJRF1j5YhOCKHfd9i6Y9FOI1.ej3U6F-OM2MomEPj" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 16 -->
+<div class="lecture-box" onclick="toggleLecture('lec16', this)">
+  <div class="lecture-header"><span>1️⃣6️⃣ Vocabulary – Class 1</span><i id="arrow-lec16">▼</i></div>
+  <div id="lec16" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/i-myNcYv2s494nBqrzcBYy04tiHDioYWUJtK4Rb97ZObMhfq-Fh5Xk3Dp4nX7RB0.tDRvMgqNqLHbCm4R" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 17 -->
+<div class="lecture-box" onclick="toggleLecture('lec17', this)">
+  <div class="lecture-header"><span>1️⃣7️⃣ Vocabulary – Class 2</span><i id="arrow-lec17">▼</i></div>
+  <div id="lec17" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/Uy-Zd_5FzQiSd2cj98_LqNj7lHUqRZv7mKFLpN0hBtT_D0askvzYWM4XwWFoMEbO.zi76Mu2BIRQj58Lw" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+<!-- Lecture 18 -->
+<div class="lecture-box" onclick="toggleLecture('lec18', this)">
+  <div class="lecture-header"><span>1️⃣8️⃣ Vocabulary – Class 3</span><i id="arrow-lec18">▼</i></div>
+  <div id="lec18" class="lecture-content">
+    <a href="https://us06web.zoom.us/rec/share/uFvl0Q-SjF-sW5sq31h45RKkcM75Va0x9qyJLr6RBBqD7XZpAiN5wSi6uD8qzt_C.i5SbW2ZYW7DrlfN-" target="_blank" class="btn-watch">🎥 Watch Class</a>
+  </div>
+</div>
+
+
+</div>
+
+<a href="dashboard.html" class="btn-back">⬅ Back to Dashboard</a>
+<footer>⚡ Designed by <b>Aditya Shirke</b> | Baat Cheet</footer>
+
+<script>
+function toggleLecture(id,box){
+document.querySelectorAll('.lecture-content').forEach(c=>c.classList.remove('active'));
+document.querySelectorAll('.lecture-box').forEach(b=>b.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+box.classList.add('active');
+}
+</script>
+
+</body>
+</html>
